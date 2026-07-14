@@ -1,0 +1,33 @@
+--- Page 1 ---
+DeepLearning.AI / ChatGPT Prompt Engineering for Developers Course Syllabus < > All Courses Start Free Trial H
+ChatGPT Prompt Engineering
+for Developers
+Introduction
+Video · 6m
+Guidelines
+Video with Code Example · 17m
+Iterative
+Video with Code Example · 13m
+Summarizing
+Video with Code Example · 7m
+Inferring
+Video with Code Example · 11m
+90%
+Accomplishment
+Attempt: 3 left (3 attempts every 24 hours)
+Quiz
+0/70 points earned
+You must earn 50/70 points to pass.
+Question 1: 0/10 points
+In the context of large language models, what does prompt engineering
+involve?
+This field is required
+Prompt engineering involves designing and refining inputs to
+increase the likelihood of getting desired outputs from a model.
+Prompt engineering involves training a new large language
+model for a specific task.
+Unlock this quiz with a membership
+Access quizzes and hands-on labs
+Earn certificates for completed courses
+New courses and updates added weekly
+Start Free Trial

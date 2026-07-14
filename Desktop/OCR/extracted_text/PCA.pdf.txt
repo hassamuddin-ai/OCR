@@ -1,0 +1,154 @@
+--- Page 1 ---
+Data set is given reduce dimension from 2 to 1
+| Feature | Example 1 | Example 2 | Example 3 | Example 4 |
+| :--- | :--- | :--- | :--- | :--- |
+| x | 4 | 8 | 13 | 7 |
+| y | 11 | 4 | 5 | 14 |
+
+Solution:
+Step 1 : Data set
+| Feature | Ex 1 | Ex 2 | Ex 3 | Ex 4 |
+| :--- | :--- | :--- | :--- | :--- |
+| x | 4 | 8 | 13 | 7 |
+| y | 11 | 4 | 5 | 14 |
+
+no of features = n = 2
+no of samples N = 4
+
+Step 2: Computation of mean of variables:
+
+x̄ = 4 + 8 + 13 + 7 / 4 = 8
+ȳ = 11 + 4 + 5 + 14 / 4 = 8.5
+
+Step 3: Computation of Covariance matrix
+Now generate ordered pairs
+(x, x) (x, y) (y, x) (x, x)
+Now calculate covariance of all ordered
+pairs
+cov(x, x) = 1 / N-1 Σ K=1 to n (xik - x̄i) (xjk - x̄j)
+= 1 / 4-1 [(4-8)² + (8-8)² + (13-8)² + (7-8)²]
+cov(x, x) = 14
+
+--- Page 2 ---
+Cov (x,y) = 1 [ (4-8)(11-8.5) + (8-8)(4-8.5) +
+4-1 (13-8)(5-8.5) + (7-8)(14-8.5) ]
+
+Cov (x,y) = -11
+So
+Cov (x,y) = Cov (y,x) = -11
+
+Cov (y,y) = 1 [ (11-8.5)² + (4-8.5)² + (5-8.5)² + (14-8.5)² ]
+4-1
+
+Cov (y,y) = 23
+
+Construct covariance matrix.
+x y
+S = Cov = x [ 14 -11 ]
+y [ -11 23 ]
+
+Step-4: Eigen value, Eigen vector, Normalized
+eigen vector.
+(i) Eigen value
+det (S-λI) = 0
+
+[ 14 -11 ] - λ [ 1 0 ] = 0
+[ -11 23 ] [ 0 1 ]
+
+[ 14 -11 ] [ λ 0 ] = 0
+[ -11 23 ] [ 0 λ ]
+
+det ( 14-λ -11 ) = 0
+( -11 23-λ )
+
+(14-λ) (23-λ) - (-11 x -11) = 0
+λ² - 37λ - 201 = 0
+
+--- Page 3 ---
+with the help of quadratic root equation
+1 √b²-4ac
+2a
+
+λ = 30.3849 , 6.6151
+λ1 > λ2
+λ1 = 30.3849
+λ2 = 6.6151
+Largest λ values will be consider as first
+principal component
+
+(ii) Eigen vector of λ1 where U1 is
+eigen vector.
+(S - λ1I) U1 = 0 U1 = [u1/u2]
+
+[14-λ1 -11] [u1] = 0
+[-11 23-λ1] [u2]
+
+(14-λ1)u1 - 11 u2 = 0 -------- (1)
+- 11 u1 + (23-λ1) u2 = 0 -------- (2)
+Now consider eq (1)
+u1 = u2 = t
+11 14-λ1
+
+where t = 1
+u1 = 11
+u2 = 14-λ1
+Eigen vector U1 of λ1 = [11 / 14-λ1]
+
+[ 11 / 14 - 30.3849 ] = [ 11 / -16.3849 ]
+
+--- Page 4 ---
+(iii) Normalize the eigen vector
+e₁ = [ 11 ]
+      [ -16.3849 ]
+= [ 11 / √11² + (-16.3849)² ]
+  [ -16.3849 / √11² + (-16.3849)² ]
+
+= [ 0.5574 ]
+  [ -0.8303 ]
+
+For λ₂
+e₂ = [ 0.8303 ]
+     [ 0.5574 ]
+
+Step 5: Derive new data set.
+      Ex₁    Ex₂    Ex₃    Ex₄
+First Principal [ P₁₁ | P₁₂ | P₁₃ | P₁₄ ]
+Component PC1
+
+P₁₁ = e₁ᵀ [ 4-8 ]
+         [ 11-8.5 ]
+
+= [ 0.5574 -0.8303 ] [ -4 ]
+                     [ 2.5 ]
+
+P₁₁ = -4.3052
+P₁₂ = [ 0.5574 -0.8303 ] [ 8-8 ]
+                        [ 4-8.5 ]
+
+P₁₂ = 3.7361
+
+P₁₃ = (5.6928)
+P₁₄ = -5.1238
+
+--- Page 5 ---
+Pe1 = Ex1 Ex2 Ex3 Ex4
+-4.3052 3.7361 5.6928 -5.1238
+Coordinate system for Principal Components.
+y
+14
+12
+10
+8
+6
+4
+2
+0
+2 4 6 8 10 12 14 16 18 x
+-5.1238
+-4.3052
+(0.8303, 0.5574)
+(0.5574, -0.8303)
+3.7361
+5.6928
+e2
+e1

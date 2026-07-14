@@ -1,0 +1,24 @@
+PROMPTING TECHNOQUES
+1. Zero-Shot Prompting
+No examples given, just the instruction.
+Example: "Classify the sentiment: 'The battery life is decent but the screen scratches easily.'"
+2. One-Shot Prompting
+One example given to show the expected format.
+Example: "Review: 'This laptop is fast.' → Positive. Now classify: 'The battery life is decent but the screen scratches easily.' →"
+3. Few-Shot Prompting
+Multiple examples given before the actual task.
+Example: "'Fast and reliable' → Positive. 'Terrible service' → Negative. 'Average phone' → Neutral. 'Battery is decent but screen scratches easily' →"
+4. Role-Based Prompting
+Assigns the model a persona to shape tone and perspective.
+Example: "You are a professional literary critic. Comment on the tone of this paragraph."
+5. Instruction-Based Prompting
+Gives direct, explicit task and format instructions.
+Example: "Summarize this article in exactly 3 bullet points, each under 15 words."
+6. Chain-of-Thought (CoT) Prompting
+Asks the model to reason step-by-step before answering.
+Example: "A store had 120 apples, sold 45 then 30. Solve step by step and give the final answer."
+7. Few-Shot Chain-of-Thought
+Combines examples with worked-out reasoning steps.
+Example: "Q: Train travels 60km in 2h, speed? A: 60÷2 = 30 km/h. Q: Car travels 150km in 3h, speed? A:"
+CHATBOT:
+CHATBOT

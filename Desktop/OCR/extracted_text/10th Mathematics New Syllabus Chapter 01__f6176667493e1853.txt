@@ -1,0 +1,798 @@
+--- Page 1 ---
+UNIT 1
+Complex Numbers
+Students' Learning Outcomes
+After completing this unit, the students will be able to;
+▶ Identify complex numbers, complex conjugate, absolute value or modulus of a complex
+number.
+▶ Apply algebraic properties and perform basic operations on complex numbers.
+▶ Demonstrate additive identity and multiplicative identity for the set of complex numbers.
+▶ Find additive inverse and multiplicative inverse of a complex number z.
+▶ Demonstrate the following properties of a complex number z.
+o |z| = |-z| = |z|
+o z = z, z z = |z|²
+o z₁ + z₂ = z₁ + z₂
+o z₁z₂ = z₁ z₂ ; (z₁/z₂) = z₁/z₂, z₂ ≠ 0
+▶ Apply the Geometric interpretation of a complex number, modulus of a complex number and
+algebraic operations of a complex number.
+▶ Find real and imaginary parts of complex numbers of the type (x + iy)ⁿ and
+(x₁ + iy₁ / x₂ + iy₂)ⁿ, x₂ + iy₂ ≠ 0, where n = ±1 and n = ±2.
+▶ Solve the simultaneous linear equations with complex coefficients.
+INTRODUCTION
+This unit introduces the fascinating world of complex numbers, beginning with their
+identification and the exploration of related concepts such as the complex conjugate,
+modulus and their representation in both algebraic and geometric forms. Students will
+apply core algebraic operations and understand how complex numbers obey
+properties. The unit also extends to evaluate expressions involving powers and
+quotients of complex numbers, extracting real and imaginary parts and solving
+simultaneous linear equations with complex coefficients.
+
+--- Page 2 ---
+UNIT 1 ► Complex Numbers
+
+1.1 Complex Numbers
+Before we explore complex numbers, let's first consider the question: "Is there a real
+number whose square is negative?" To answer this question, we can examine a few
+simple examples. Let's take a look at equations 1 and 2 for better understanding.
+
+Equation 1: x² - 1 = 0
+x² - 1 = 0
+x² = 1
+x = ±√1 ⇒ x = ±1
+[Graph 1.1]
+Figure 1.1
+Equation 1 has two real solutions
+x = -1, 1. The graph of
+f(x) = x² - 1 crosses the x-axis at
+(-1, 0) and (1, 0).
+
+Equation 2: x² + 1 = 0
+x² + 1 = 0
+x² = -1
+x = ±√-1
+[Graph 1.2]
+Figure 1.2
+Equation 2 has no real solution,
+since the graph off(x) = x² + 1
+does not cross the x-axis.
+
+This is because squaring any real number never results in a negative value. Therefore,
+if equation 2 has a solution, we need to introduce a new kind of number, an imaginary
+number, defined as the square root of -1. This imaginary unit is represented by the
+symbol i (iota). The imaginary number tells us that i² = -1.
+
+Example 1 Simplify the following:
+(i) i⁷ (ii) i⁸ (iii) i¹⁷ (iv) i⁻²⁵
+
+Solution
+(i) i⁷ = i⁶ × i = (i²)³ × i = (-1)³ × i = -i
+(ii) i⁸ = (i²)⁴ = (-1)⁴ = 1
+
+Do you know?
+Complex numbers are essential for
+many technologies like smartphone
+signal processing and MRI imaging.
+
+--- Page 3 ---
+(iii) $i^{17} = i^{16} \times i = (i^2)^8 \times i = (1)^8 \times i = i$
+(iv) $i^{-25} = \frac{1}{i^{25}} = \frac{1}{i^{24} \times i} = \frac{1}{(i^2)^{12} \times i} = \frac{1}{(-1)^{12} \times i} = \frac{1}{1 \times i} = \frac{1}{i} \times \frac{i}{i} = \frac{i}{i^2} = \frac{i}{-1} = -i$
+
+We have observed that the equation $x^2 + 1 = 0$ has no solution within the real number
+system. To address equations like this, we expand the real number system to include
+new types of numbers, leading to the development of the complex number system in
+rectangular form.
+
+History!
+The idea of complex numbers first emerged in $16^{th}$ century, when Italian
+Mathematician Gerolamo Cardano discovered that equations could still be
+solved when they involved the square root of negative number. In the $18^{th}$
+century, Carl Friedrich Gauss (German Mathematician and astronomer)
+expanded this early idea.
+
+A complex number is a number expressed in the form $x + iy$, where $x$ and $y$ are real
+numbers and $i$ is the imaginary unit, defined by $i^2 = -1$.
+
+Rectangular Form of a Complex Number
+A complex number is of the form $x + iy$ (or $x + yi$), where $x$ and $y$ are real
+numbers. $x$ is called the real part and $y$ is called the imaginary part of the complex
+number.
+(i) If $x = 0$, the complex number is said to be pure imaginary.
+(ii) If $y = 0$, the complex number is said to be real.
+(iii) It is customary to denote the standard rectangular form of a complex
+number $x + iy$ as $z$ and we write $x = Re(z)$ and $y = Im(z)$.
+For example, $Re(5 - 7i) = 5$ and $Im(5 - 7i) = -7$.
+
+1.1.2 Equality of Complex Numbers
+Two complex numbers $z_1 = x_1 + iy_1$ and $z_2 = x_2 + iy_2$ are said to be equal if and only
+if $Re(z_1) = Re(z_2)$ and $Im(z_1) = Im(z_2)$. i.e. $x_1 = x_2$ and $y_1 = y_2$.
+For example, if $\alpha + i\beta = -2 + 5i$, then $\alpha = -2, \beta = 5$.
+
+--- Page 4 ---
+UNIT 1 ► Complex Numbers 4
+Example 2 If (2x - 1) + (y + 4)i = 5 + 7i, then find the values of x and y.
+Solution Given that (2x - 1) + (y + 4)i = 5 + 7i
+Since the two complex numbers are equal, their real and imaginary parts must be equal.
+∴ 2x - 1 = 5 , y + 4 = 7
+2x = 6 , y = 7 - 4
+x = 3 , y = 3
+
+EXERCISE 1.1
+1. Simplify the following:
+(i) i^5 (ii) i^16 (iii) (-i)^-19 (iv) 27i^-26
+(v) i^11 + i^5 (vi) (i^4 + i^3 + i^2 + i)^2 (vii) (i^8/i^5)^-5 (viii) i^13 x i^29
+2. Write in terms of i.
+(i) 2 + √-4 (ii) 3 - √-7 (iii) 2/5 + √-16/5 (iv) √2 - √-3
+3. Find the values of x and y.
+(i) (2x + 5) + (y - 3)i = 1 + 2i (ii) (3x + 2) - (4 - y)i = 5 + 3i
+(iii) (2 + i)x + (1 - 2i)y = 3 + 4i (iv) (1 - i)x + (2 + i)y = 4 - i
+(v) (3x - 1) + (2y - 3)i = 8 + 7i
+1.2 Algebraic Operations on Complex Numbers
+1.2.1 Scalar Multiplication of Complex Numbers
+If z = x + iy and k ∈ R, then we define kz = (kx) + (ky)i or (kx) + i(ky)
+The following diagram shows kz for k = 2, 1/2, -1
+Figure 1.3 Figure 1.4 Figure 1.5
+
+--- Page 5 ---
+5 UNIT 1 Complex Numbers
+1.2.2 Addition of Two Complex Numbers
+If z₁ = x₁ + iy₁ and z₂ = x₂ + iy₂ where x₁, x₂, y₁
+and y₂ ∈ R, then
+z₁ + z₂ = (x₁ + iy₁) + (x₂ + iy₂)
+= (x₁ + x₂) + i (y₁ + y₂)
+From figure 1.6, also by the parallelogram
+law of addition,
+z₁ + z₂ = (x₁ + x₂) + i(y₁ + y₂)
+History!
+The fundamental rules for addition, subtraction, multiplication and division of complex numbers
+were formulated by the Italian mathematician Rafael Bombelli (1526 – 1572). He is widely
+recognized as the first to establish a systematic algebra for complex numbers.
+Example 3
+Add (3 + 4i) and (5 – 2i).
+Solution
+(3 + 4i) + (5 – 2i)
+= (3 + 5) + (4 – 2)i
+= 8 + 2i
+1.2.3 Subtraction of Two Complex Numbers
+If z₁ = x₁ + iy₁ and z₂ = x₂ + iy₂, where x₁, x₂, y₁, y₂ ∈ R,
+then z₁ – z₂ = (x₁ + iy₁) – (x₂ + iy₂) = (x₁ – x₂) + i (y₁ – y₂)
+z₁ – z₂ = z₁ + (–z₂)
+= (x₁ + iy₁) + (–x₂ – iy₂)
+= (x₁ – x₂) + i(y₁ – y₂)
+Example 4 Simplify: (i) (8 + 2i) – (5 – 6i) (ii) (4 – 3i) – (2 – 5i)
+Solution (i) (8 + 2i) – (5 – 6i)
+= 8 + 2i – 5 + 6i
+= (8 – 5) + (2i + 6i)
+= 3 + 8i
+Skilled Practice!
+If z₁ – z₂ = 4 + 6i and z₂ = 3 – 2i,
+then find z₁.
+
+--- Page 6 ---
+UNIT 1 ► Complex Numbers 6
+
+(ii) (4 - 3i) - (2 - 5i)
+= 4 - 3i - 2 + 5i
+= (4 - 2) + (-3 + 5)i = 2 + 2i
+
+1.2.4 Multiplication of Two Complex Numbers
+Let z₁ = x₁ + iy₁, z₂ = x₂ + iy₂
+then z₁z₂ = (x₁ + iy₁) (x₂ + iy₂)
+= x₁(x₂ + iy₂) + iy₁(x₂ + iy₂)
+= x₁x₂ + x₁y₂i + y₁x₂i + i²y₁y₂
+= (x₁x₂ - y₁y₂) + i(x₁y₂ + y₁x₂) ∵ i² = -1
+
+Example 5
+(i) Simplify: (3 - 4i)(5 - 6i)
+(ii) If z₁ = 2 + 3i and z₂ = 4 + 7i, then find z₁z₂.
+
+Solution
+(i) (3 - 4i) (5 - 6i)
+= 3(5 - 6i) - 4i(5 - 6i)
+= 15 - 18i - 20i + 24i²
+= 15 - 38i + 24(-1)
+= 15 - 38i - 24
+= (15 - 24) - 38i = -9 - 38i
+
+(ii) z₁z₂ = (2 + 3i)(4 + 7i)
+Using
+(x₁ + iy₁) (x₂ + iy₂) = (x₁x₂ - y₁y₂) + i(x₁y₂+y₁x₂)
+z₁z₂ = (2 × 4 - 3 × 7) + i(2 × 7 + 3 × 4)
+= (8 - 21) + (14 + 12)i
+= -13 + 26i
+
+1.2.5 Division of Two Complex Numbers
+Let z₁ = x₁ + iy₁, z₂ = x₂ + iy₂
+Now, z₁/z₂ = x₁ + iy₁ / x₂ + iy₂, z₂ ≠ 0
+= x₁ + iy₁ / x₂ + iy₂ × x₂ - iy₂ / x₂ - iy₂
+= x₁x₂ - ix₁y₂ + iy₁x₂ - i²y₁y₂ / (x₂)² - (iy₂)²
+= x₁x₂ - i(x₁y₂ - y₁x₂) + y₁y₂ / x₂² + y₂² (∵ i² = -1)
+= x₁x₂ + y₁y₂ - i(x₁y₂ - y₁x₂) / x₂² + y₂²
+= x₁x₂ + y₁y₂ / x₂² + y₂² + i(y₁x₂ - x₁y₂) / x₂² + y₂²
+
+Skilled Practice!
+1. Simplify:
+(1 + 2i / 3 - i) (2 + i)
+2. Find the complex number z
+if z / 2 + i = 3 - i
+
+--- Page 7 ---
+7 UNIT 1 Complex Numbers
+Example 6 Express 3+4i in the form of x + iy or x + yi.
+5-7i
+Solution 3+4i = 3+4i x 5+7i = 15 + 21i + 20i +28i²
+5-7i 5-7i 5+7i (5)² - (7i)²
+= 15 - 28 + (21 + 20)i as i² = -1
+25 + 49
+= -13 + 41i
+74
+= -13 + 41 i
+74 74
+1.2.6 Properties of Complex Numbers
+The complex numbers satisfy the The complex numbers satisfy
+following properties under addition. the following properties under
+multiplication.
+(i) Closure Property (i) Closure Property
+For any two complex numbers z₁ and z₂. For any two complex numbers z₁
+the sum z₁ + z₂ is also a complex number. and z₂, the product z₁z₂ is also a
+complex number.
+(ii) The Commutative Property (ii) The Commutative
+For any two complex numbers z₁ and z₂, Property
+z₁ + z₂ = z₂ + z₁ For any two complex numbers z₁
+and z₂,
+z₁z₂ = z₂z₁
+(iii) The Associative Property (iii) The Associative Property
+For any three complex numbers z₁, z₂ and z₃, For any three complex numbers
+(z₁ + z₂) + z₃ = z₁ + (z₂ + z₃) z₁, z₂ and z₃,
+(z₁ z₂)z₃ = z₁(z₂z₃)
+(iv) The Additive Identity (iv) The Multiplicative Identity
+There exists a complex number 0 = 0 + 0i There exists a complex number
+such that, for every complex number z, 1 = 1 + 0i such that, for every
+z + 0 = 0 + z = z complex number z,
+The complex number 0 = 0 + 0i is known z x 1 = 1 x z = z
+as additive identity. The complex number 1 = 1 + 0i is
+known as multiplicative identity.
+
+--- Page 8 ---
+UNIT 1 ► Complex Numbers 8
+
+(v) The Additive Inverse
+For every complex number z there exists a
+complex number -z such that,
+z + (-z) = (-z) + z = 0.
+-z is called the additive inverse of z.
+
+(v) The Multiplicative Inverse
+For any non-zero complex number
+z, there exists a complex number
+w such that, zw = wz = 1
+w is called the multiplicative
+inverse of z. w and it is denoted by
+z⁻¹.
+
+(vi) Distributive Property of Multiplication Over Addition
+For any three complex numbers z₁, z₂, and z₃
+z₁(z₂ + z₃) = z₁ z₂ + z₁ z₃ and (z₁ + z₂) z₃ = z₁ z₃ + z₂ z₃
+
+Example 7 If z = -7 - 4i, then show
+that z + 0 = z.
+Solution
+z + 0 = (-7 - 4i) + (0 + 0i)
+= -7 - 4i + 0 + 0i
+= -7 - 4i = z
+Shows z + 0 = z (0 is the additive identity)
+
+Example 8 Verify the multiplicative
+identity for z = 3 - 2i.
+Solution
+z × 1 = (3 - 2i)(1 + 0i)
+= 3 + 0i - 2i - 0i²
+= 3 - 2i = z
+1 × z = (1 + 0i)(3 - 2i)
+= 3 - 2i + 0i - 0i²
+= 3 - 2i = z
+Hence, verified that z × 1 = 1 × z = z
+
+Example 9 Find the additive inverse
+of z = 7 - 10i.
+Solution
+z = 7 - 10i
+Additive inverse of z = -7 + 10i
+because z + (-z) = 7 - 10i + (-7 + 10i)
+= 7 - 10i - 7 + 10i = 0
+
+Example 10 Find multiplicative
+inverse of 4 - 3i.
+Solution
+Let z = 4 - 3i
+Multiplicative inverse of z = 1 / (4 - 3i)
+Then z⁻¹ = 1 / (4 - 3i)
+= (4 + 3i) / ((4 - 3i)(4 + 3i)) = (4 + 3i) / ((4)² - (3i)²)
+z⁻¹ = (4 + 3i) / (16 + 9) = (4 + 3i) / 25 = 4/25 + 3i/25
+
+EXERCISE 1.2
+
+1. Simplify and write in the form a + bi:
+(i) (2 + 5i) + (3 - 2i) (ii) (16 - 3i) + (9 + 2i)
+(iii) (9 - 2i) - (7 - 3i) (iv) (11 + 9i) - (9 - 7i)
+(v) (3 + 4i)(2 - 3i) (vi) (5 - 2i)(3 - 4i)
+(vii) (3 - 5i) ÷ (2 - 4i) (viii) (5 + 2i) ÷ (6 - 3i)
+
+2. Write additive inverse for each complex number:
+(i) 3 + 2i (ii) 4 - 3i (iii) 5 - 7i (iv) -2/3 + 5/4i
+
+--- Page 9 ---
+9 UNIT 1 Complex Numbers
+3. Find multiplicative inverse for each complex number:
+(i) 4 + 5i (ii) 6 + 2i (iii) 7 - 3i (iv) √5 - 4i
+4. If z₁ = 2 + i, z₂ = 2 - 3i and z₃ = 2 + i, then verify that
+(i) z₁ + z₂ = z₂ + z₁ (ii) z₁z₂ = z₂z₁
+(iii) (z₁ + z₂) + z₃ = z₁ + (z₂ + z₃) (iv) (z₁z₂)z₃ = z₁(z₂z₃)
+(v) z₁ + (-z₁) = (-z₁) + z₁ = 0
+5. If (1+i)² / 2-i = x + iy, then find the values of x and y.
+6. If (2x+iy)(1-i) = 4 + 2i, then find the values of x and y.
+7. Find the values of a and b, if (a + bi)(1 + 3i) = -8 + 11i.
+
+1.3 Complex or Argand Plane
+A complex number z = x + iy is exclusively determined by an ordered pair of real number (x, y). The numbers 2 - 5i, 8 and -7i are equivalent to (2, -5), (8, 0) and (0, -7) respectively. In this manner, a complex number z = x + iy can be represented by the point (x, y) in the coordinate plane.
+If we consider x-axis as real axis and y-axis as imaginary axis to represent a complex number, then the xy-plane is called complex plane or Argand plane. It is named in honour of the Swiss mathematician Jean Argand (1768-1822).
+A complex number is represented not only by a point, but also by a position vector pointing from the origin to the point. The complex number, the corresponding point and the vector are all typically denoted by the same symbol, z. Geometrically, a complex number can be interpreted either as a point in the complex plane C or as a vector in the Argand plane.
+
+Figure 1.8
+Complex number as a point.
+
+Figure 1.9
+Complex number by a position vector pointing from origin to the point.
+
+--- Page 10 ---
+UNIT 1 Complex Numbers 10
+Here some complex numbers are plotted on the complex plane.
+Im
+5
+-3+4i
+4
+3
+2
+1
+4+i
+-5 -4 -3 -2 -1 0 1 2 3 4 5
+-1
+Re
+-2
+-3
+-3-3i
+3-4i
+-4
+-5
+Figure 1.10
+1.3.1 Conjugate of a Complex Number
+The conjugate of the complex number z = x + iy is defined as the complex number z = x - iy.
+The complex conjugate of z is denoted by z. To get the conjugate of the complex
+number z, simply change i by -i in z. For instance 3 - 8i is the conjugate of 3 - 8i. The
+product of a complex number with its conjugate is a real number.
+For example, (1 + 2i)(1 - 2i) = (1)² - (2i)² = 1 + 4 = 5
+1.3.2 Geometrical Representation of Conjugate of a Complex Number
+Geometrically, the conjugate of z is obtained by reflecting z on the real axis.
+-4+4i Im 4
+3
+2
+1
+-4 -3 -2 -1 0 1 2 3 4
+-1
+Re
+-2
+-3
+-4-4i
+Figure 1.11
+Im 4
+3+3i
+3
+2
+1
+-1 0 1 2 3 4
+-1
+Re
+-2
+-3
+3-3i
+-4
+Figure 1.12
+
+--- Page 11 ---
+11 UNIT 1 Complex Numbers
+
+Note
+Two complex numbers x + iy and x - iy, are known as conjugates of each other. Conjugates are
+particularly useful when dividing complex numbers. By multiplying both the numerator and the
+denominator by the conjugate of the denominator, the complex number in the denominator can be
+transformed into a real number.
+
+1.3.3 Properties of Complex Conjugate
+For any two complex numbers z₁ and z₂, we have
+Property 1 z₁ + z₂ = z₁ + z₂
+Proof: Let z₁ = x₁ + iy₁, z₂ = x₂ + iy₂, where x₁, y₁, x₂, y₂ ∈ R
+Now, z₁ + z₂ = (x₁ + iy₁) + (x₂ + iy₂)
+= (x₁ + x₂) + i(y₁ + y₂)
+= (x₁ + x₂) - i(y₁ + y₂) = x₁ + x₂ - iy₁ - iy₂
+= (x₁ - iy₁) + (x₂ - iy₂) = z₁ + z₂
+Example 11 If z₁ = 4 + 3i, z₂ = 5 + 2i then prove that z₁ + z₂ = z₁ + z₂.
+Solution z₁ + z₂ = 4 + 3i + 5 + 2i = 9 + 5i
+z₁ + z₂ = 9 - 5i ... (i)
+z₁ = 4 - 3i
+z₂ = 5 - 2i
+z₁ + z₂ = 4 - 3i + 5 - 2i
+z₁ + z₂ = 9 - 5i ... (ii)
+From (i) and (ii), we get
+z₁ + z₂ = z₁ + z₂
+Property 2 z₁z₂ = z₁ z₂
+Proof: Let z₁ = x₁ + iy₁
+and z₂ = x₂ + iy₂ where x₁, y₁, x₂, y₂ ∈ R
+z₁z₂ = (x₁ + iy₁) (x₂ + iy₂)
+= (x₁x₂ - y₁y₂) + i(x₁y₂ + y₁x₂)
+Therefore: z₁z₂ = (x₁x₂ - y₁y₂) + i(x₁y₂ + y₁x₂)
+= (x₁x₂ - y₁y₂) - i(x₁y₂ + y₁x₂) ... (i)
+and z₁ z₂ = (x₁ - iy₁) (x₂ - iy₂)
+= (x₁ - iy₁) (x₂ - iy₂)
+= (x₁x₂ - y₁y₂) - i (x₁y₂ + y₁x₂) ... (ii)
+From (i) and (ii), we get
+z₁z₂ = z₁ z₂
+
+--- Page 12 ---
+UNIT 1 ► Complex Numbers 12
+Example 12 If z₁ = 3 + 4i, z₂ = 2 + 3i then prove that z₁z₂ = z₁ z₂.
+Solution Now, z₁z₂ = (3 + 4i) (2 + 3i)
+= 6 + 9i + 8i + 12i²
+= 6 + 17i - 12
+= -6 + 17i
+z₁z₂ = -6 - 17i ... (i)
+and z₁ z₂ = (3 - 4i) (2 - 3i)
+= 6 - 9i - 8i + 12i²
+= 6 - 9i - 8i - 12
+z₁ z₂ = -6 - 17i ... (ii)
+From (i) and (ii), we get
+z₁z₂ = z₁ z₂
+Property 3 (z₁/z₂) = z₁/z₂, (z₂ ≠ 0)
+Proof: Let z₁ = x₁ + iy₁
+and z₂ = x₂ + iy₂
+Now, z₁/z₂ = x₁ + iy₁ / x₂ + iy₂ = x₁ + iy₁ / x₂ + iy₂ × x₂ - iy₂ / x₂ - iy₂ = (x₁x₂ + y₁y₂) - i(x₁y₂ - y₁x₂) / x₂² + y₂²
+and (z₁/z₂) = (x₁x₂ + y₁y₂) + i(x₁y₂ - y₁x₂) / x₂² + y₂² ... (i)
+Now, z₁/z₂ = x₁ - iy₁ / x₂ - iy₂
+= (x₁ - iy₁)(x₂ + iy₂) / (x₂ - iy₂)(x₂ + iy₂)
+= x₁x₂ + ix₁y₂ - iy₁x₂ - i²y₁y₂ / x₂² + y₂²
+z₁/z₂ = (x₁x₂ + y₁y₂) + i(x₁y₂ - y₁x₂) / x₂² + y₂² ... (ii)
+From (i) and (ii), we get
+(z₁/z₂) = z₁/z₂
+
+--- Page 13 ---
+13 UNIT 1 Complex Numbers
+Example 13 If z1 = 5+4i, z2 = 3+2i, then prove that 
+Solution 
+z1/z2 = (5+4i)/(3+2i)
+= ((5+4i)(3-2i))/((3+2i)(3-2i))
+= (15-10i+12i-8i^2)/((3)^2-(2i)^2)
+= (23+2i)/(9+4)
+z1/z2 = (23+2i)/13 = 23/13 + 2/13 i
+z1/z2 = 23/13 + 2/13 i ... (i)
+z1/z2 = (5-4i)/(3-2i) = ((5-4i)(3+2i))/((3-2i)(3+2i))
+= (15+10i-12i-8i^2)/(9+4) = (15-2i+8)/(9+4)
+z1/z2 = (23-2i)/13 = 23/13 - 2/13 i ... (ii)
+From (i) and (ii), we get
+z1/z2 = z1/z2
+Property 4 z = z
+Proof: Let z = x + iy
+Then z = x - iy
+z = x + iy
+= z
+Example 14 If z = 7 + 3i, then prove that z = z.
+Solution z = 7 + 3i
+Then z = 7 - 3i
+z = 7 + 3i = z
+Hence, proved z = z
+
+Skilled Practice!
+Take any two complex numbers and prove that:
+(i) z1 + z2 = z1 + z2
+(ii) z1z2 = z1z2
+(iii) (z1/z2) = z1/z2, (z2 ≠ 0)
+
+--- Page 14 ---
+UNIT 1 ► Complex Numbers 14
+
+1.4 Modulus of a Complex Number
+Just as the absolute value of a real number measures its
+distance from the origin on the real number line, the
+modulus of a complex number measures the distance
+from the origin in the complex plane. Notice that the
+distance from the origin to the point P(x, y) lies along a
+radial line and forms the hypotenuse of a right triangle,
+where the horizontal and vertical sides have length x and
+y respectively.
+
+Definition
+If z = x + iy, then the modulus of z is denoted by |z| and defined as |z| = √x² + y².
+For example, (i) |i| = |0 + 1i| = √0² + 1² = 1
+(ii) |3 - 5i| = √(3)² + (-5)² = √9 + 25 = √34
+
+1.4.1 Properties of Modulus of a Complex Number
+Property 1 |z| = |z|
+Proof: Let z = x + iy
+Then |z| = √x² + y² ... (i)
+Now z = x - iy
+|z| = √(x)² + (-y)² = √x² + y² ... (ii)
+From (i) and (ii), we get
+|z| = |z|
+
+Example 15 If z = 5 + 4i, then show that |z| = |z|.
+Solution z = 5 + 4i
+|z| = √(5)² + (4)²
+= √25 + 16 = √41 ... (i)
+Now z = 5 - 4i
+|z| = √(5)² + (-4)²
+= √25 + 16 = √41 ... (ii)
+From (i) and (ii), we get
+|z| = |z|
+
+--- Page 15 ---
+15 UNIT 1 Complex Numbers
+Property 2 |z|=|-z|=|\bar{z}|=|\overline{-z}|
+Proof: Let z = x + iy
+Then |z| = \sqrt{x^2 + y^2} ... (i)
+|-z|=|-x-iy| = \sqrt{(-x)^2+(-y)^2}
+= \sqrt{x^2 + y^2} ... (ii)
+\bar{z} = x - iy \Rightarrow \bar{\bar{z}} = x + yi
+|\bar{z}| = \sqrt{x^2 + y^2} ... (iii)
+Here \bar{z}=x-iy as z = x + iy
+-\bar{z} = -x+iy
+|-\bar{z}| = \sqrt{(-x)^2+(y)^2}
+= \sqrt{x^2 + y^2} ... (iv)
+From (i), (ii), (iii) and (iv), we have
+|z|=|-z|=|\bar{z}|=|\overline{-z}|
+Property 3 z\bar{z} = |z|^2
+Proof: Let z = x + iy
+\therefore \bar{z} = x - iy
+Now z\bar{z} = (x + iy)(x - iy)
+= (x)^2 - (iy)^2
+= x^2 - (i^2 y^2)
+= x^2 - (-y^2) as i^2 = -1
+= x^2 + y^2 = |z|^2 as |z| = \sqrt{x^2 + y^2}
+Hence, z\bar{z} = |z|^2
+Example 16 If z = 5 + 3i, then show that z\bar{z} = |z|^2
+Solution z = 5 + 3i
+\therefore \bar{z} = 5 - 3i
+z\bar{z} = (5 + 3i)(5 - 3i)
+= (5)^2 - (3i)^2
+= (25) - (9i^2)
+
+--- Page 16 ---
+= 25 - (-9)
+= 25 + 9 = 34 ... (i)
+= √(5)² + (3)²
+|z|² = [√(5)² + (3)²]²
+= 25 + 9 = 34 ... (ii)
+From (i) and (ii), we get
+z z̄ = |z|²
+
+EXERCISE 1.3
+
+1. Find the modulus of the following complex numbers:
+(i) 4 + 3i (ii) -5 - 4i (iii) 3/5 - 4/5i (iv) -√2 - √3i
+2. If z₁ = 2 + 7i and z₂ = 4 - 3i, then verify that
+(i) z₁ + z₂ = z̄₁ + z̄₂ (ii) z₁ z₂ = z̄₁ z̄₂ (iii) (z₁/z₂) = z̄₁/z̄₂
+3. If z = 5 - 2i, then verify that
+(i) z + z̄ = 2Re(z) (ii) |z| = |z̄| (iii) |z| = |-z|
+(iv) z z̄ = |z|² (v) |z| = |-z̄|
+4. If z = 4 - 3i, then verify that |z| = |-z| = |z̄| = |-z̄|.
+5. If z₁ = 2 + 3i, z₂ = -1 + i, then evaluate:
+(i) Re(z₁ z₂) (ii) Im (z₁ z₂)
+
+1.5 Finding Real and Imaginary Parts of Complex Number
+of (x + iy)ⁿ and (x₁ + iy₁ / x₂ + iy₂)ⁿ, where x₂ + iy₂ ≠ 0 and n = ± 1
+and n = ± 2
+
+(x + iy)ⁿ when n = ± 1
+Let z = (x + iy)ⁿ be a complex number.
+(i) For n = 1
+We have z = (x + iy)¹
+= x + iy
+Re(z) = x, Im(z) = y
+(ii) For n = -1
+We have z = (x + iy)⁻¹
+
+--- Page 17 ---
+17 UNIT 1 Complex Numbers
+= 1
+x+iy
+x-iy
+=
+(x+iy)(x-iy)
+x-iy
+=
+x² + y²
+x
+iy
+=
+x² + y² x² + y²
+x
+-y
+.. Re(z) =
+, Im(z) =
+x² + y²
+x² + y²
+Example 17 Find real and imaginary parts of (4 + 3i)¯¹.
+Solution Let z = (4 + 3i)¯¹
+1
+=
+(4+3i)
+1(4-3i)
+=
+(4+3i)(4-3i)
+4-3i 4-3i 4 3
+=
+=
+=
+-i
+16+9 25 25 25
+4
+3
+.. Re(z) =
+, Im(z) = -
+25
+25
+Example 18 Find real and imaginary parts of z = (4+3i)¯².
+Solution z = (4+3i)¯²
+1
+=
+(4+3i)²
+1
+=
+(4)² + (3i)² + 2(4)(3i) 16-9+24i
+1
+=
+7+24i
+(7-24i)
+=
+(7+24i)(7-24i)
+Skilled Practice!
+Find real and imaginary
+parts of (x+iy)" for
+n = ±2
+Do you know?
+z+z
+Re(z) =
+2
+z-z
+Im(z) =
+2i
+
+--- Page 18 ---
+UNIT 1 ► Complex Numbers 18
+= 7-24i
+49+576
+= 7-24i
+625
+= 7 - 24 i
+625 625
+∴ Re(z) = 7 , Im(z) = - 24
+625 625
+Example 19 Find real and imaginary parts of z = (4+3i)^-1
+3+2i
+Solution z = (4+3i)^-1
+3+2i
+= 3+2i
+4+3i
+= (3+2i)(4-3i)
+(4+3i)(4-3i)
+= 12-9i+8i-6i^2 = 12-i+6
+(4)^2+(3)^2 16+9
+= 18-i = 18 - 1 i
+25 25 25
+∴ Re(z) = 18 , Im(z) = - 1
+25 25
+Example 20 Find real and imaginary parts of z = (1+i)^-2
+1-i
+Solution z = (1+i)^-2
+1-i
+= (1-i)^2 = (1-i)^2 = (1-i)^2
+(1+i) (1+i)(1-i) 1^2-i^2
+= (1-2i-1)^2 = (-2i)^2 = (-i)^2 = -1
+1+1 2
+
+--- Page 19 ---
+19 UNIT 1 Complex Numbers
+1.6 Solution of Simultaneous Linear Equations with
+Complex Coefficients
+More than one equation which are to be satisfied by the same values of the variables
+involved are called simultaneous equations or a system of equations.
+Example 21 Solve the given simultaneous linear equations with complex
+coefficients for z and w:
+5z - (3 + i) w = 7 - i
+(2 - i)z + 2i w = 4
+Solution 5z - (3 + i) w = 7 - i ... (i)
+(2 - i)z + 2i w = 4 ... (ii)
+Step I From equation (i), we solve for w in terms of z.
+5z - (3 + i) w = 7 - i
+(3 + i)w = 5z - 7 + i
+w = 5z - 7 + i / 3 + i ... (iii)
+Step II Put the expression of w in equation (ii)
+(2 - i)z + 2i (5z - 7 + i / 3 + i) = 4
+(2 - i)(3 + i)z + 2i(5z - 7 + i) = 4(3 + i)
+(6 + 2i - 3i - i²)z + 10iz - 14i + 2i² = 12 + 4i
+(6 - i + 1)z + 10iz - 14i - 2 = 12 + 4i
+(7 - i)z + 10iz - 14i - 2 = 12 + 4i
+7z - iz + 10iz - 14i - 2 = 12 + 4i
+7z + 9iz = 12 + 4i + 14i + 2
+7z + 9iz = 14 + 18i
+z(7 + 9i) = 2(7 + 9i)
+z = 2(7 + 9i) / 7 + 9i
+z = 2
+Step III
+Put z = 2 in (iii),
+we get
+w = 5(2) - 7 + i / 3 + i
+= 3 + i / 3 + i = 1
+Hence, z = 2, w = 1
+
+--- Page 20 ---
+UNIT 1 ► Complex Numbers 20
+
+EXERCISE 1.4
+
+1. Find the real and imaginary parts of the following complex numbers:
+(i) (8 - 3i)² (ii) (5 + 3i)⁻¹ (iii) (4 - 5i)⁻¹
+(iv) (4 - 3i)⁻² (v) (3 + 2i / 4 + 3i)⁻¹ (vi) (2 - i / 2 + i)⁻²
+(vii) (1 - 2i / 1 + i)²
+
+2. Solve the following simultaneous linear equations with complex coefficients
+for w and z:
+(i) 3z + (2 + i)w = 11 - i (ii) 2z + (3 + i)w = 9 - i
+(2 - i)z - w = -1 + i -iz - iw = 3i
+(iii) z - 4w = 3i (iv) z + w = 3i
+2z + 3w = 1 - 5i 2z + 3w = 2
+(v) 2z + (3 + i)w = 1
+(1 - i)w = 2
+
+REVIEW EXERCISE 1
+
+1. Four possible answers are given for the following questions. Choose the correct
+answer:
+(i) i² + i⁴ =
+(a) -1 (b) 0 (c) 1 (d) 2
+(ii) Real part of (2 - 3i) (2 + 3i) is:
+(a) -3 (b) 1 (c) 4 (d) 13
+(iii) Imaginary part of (2 - i) (2 + i) is:
+(a) 0 (b) 1 (c) 7 (d) 9
+(iv) x + iy will be pure imaginary number, when:
+(a) y = 0 (b) x = 0 (c) i = 0 (d) x = 0, y = 0
+(v) What is additive inverse of 5 - 2i?
+(a) 5 + 2i (b) -5 - 2i (c) 5 - 2i (d) -5 + 2i
+(vi) What is multiplicative inverse of z = 1 + i?
+(a) 1 - i (b) i (c) 1/2 - 1/2 i (d) -1/√2 + 1/√2 i
+
+--- Page 21 ---
+21 UNIT 1 ► Complex Numbers
+(vii) If z = 4 – 3i, then z z =
+(a) 3 (b) 9 (c) 16 (d) 25
+(viii) Conjugate of 9 – 4i is:
+(a) –9 – 4i (b) 9 + 4i (c) 9 + 9i (d) 4 – 9i
+(ix) If z = 4 + 4i, then z + z =
+(a) 8 (b) 8 + 8i (c) 8i (d) 0
+(x) If z = 5 + 4i, then |z| =
+(a) 9 (b) 25 (c) 41 (d) √41
+2. (i) Is “0” a complex number? Explain.
+(ii) What is the result of multiplying a complex number by its conjugate?
+(iii) State the condition for two complex numbers to be equal.
+3. Simplify:
+(i) i^37 (ii) i^3 × i^11 (iii) (–i)^–9
+(iv) (3 – 4i) (5 – 6i) (v) (3 + 4i) + (5 – 7i)
+4. Find additive and multiplicative inverse of z = 8 + 9i.
+5. If z₁ = 3 + 4i and z₂ = 2 + 3i, then verify that
+(i) z₁+z₂ = z₁+z₂ (ii) z₁z₂ = z₁ z₂ (iii) (z₁/z₂) = z₁/z₂
+(iv) |z₁| = |–z₁| (v) z₂ = z₂ (vi) z₁z₁ = |z₁|²
+6. If z₁ = 5 + 4i, z₂ = 3 + 2i, then find
+(i) z₁z₂ (ii) z₁/z₂ (iii) z₁z₂ (iv) |z₁z₂|
+7. Find real and imaginary parts of z = (2 + 7i)⁻¹.
+8. Solve the given simultaneous linear equations with complex coefficients for z and w:
+iz + (2 – i) w = 4 + i
+iz + (3 + i) w = 3 + 3i
+9. Solve (3 – 4i) (a + bi) = 1 + 0i and find the values of a and b.
+10. Solve the equation for x and y:
+(3 – 2i) (x + yi) = 2(x – 2yi) + 2i – 1

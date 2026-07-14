@@ -1,0 +1,1983 @@
+--- Page 1 ---
+بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ
+(In the Name of Allah, the Most Compassionate, the Most Merciful.)
+
+BIOLOGY
+9
+
+Based on Revised National Curriculum of Pakistan 2023
+
+PUNJAB CURRICULUM AND
+TEXTBOOK BOARD, LAHORE
+
+--- Page 2 ---
+This textbook is based on updated / revised National Curriculum of
+Pakistan 2023 and has been approved by the Board
+All rights are reserved with the Punjab Curriculum and Textbook Board, Lahore
+No part of this textbook can be copied, translated, reproduced or used for preparation of
+test paprs,guidebooks,keynotes and helping books.
+
+Authors
+• Dr. Rahela Nadeem
+• Dr. Adnan Ahmad Rana
+• Dr. Robeela Shabbir
+• Mr. Zunnorain Ahmed
+• Muhammad Naveed Asghar
+
+Editor
+• Dr. Atif Yaqub
+• Dr. Robeela Shabbir
+• Mr. Zunnorain Ahmed
+
+Director Manuscript
+Ms. Rehana Farhat
+
+Coordinator
+Ms. Farida Sadiq
+
+Dy. Director(Sciences)
+Mr. Imtiaz Hussain
+
+Supervision
+• Dr. Robeela Shabbir
+• Mr. Zunnorain Ahmed
+
+Dy.Director(Art&Design)
+Ms. Aisha Sadiq
+
+Design & layout
+Ms.Sameira Ismail
+
+--- Page 3 ---
+BIOLOGY 9
+Table of Contents
+Chapter 1- THE SCIENCE OF BIOLOGY 1
+1.1- Biology and its Branches 2
+1.2- Relation of Biology with Other Sciences 4
+1.3- Careers in Biology 6
+1.4- Quranic Instructions to Reveal the Study of Life 8
+1.5- Science as a Collaborative Field 9
+1.6- Scientific Method 10
+1.7- Theory and Law/Principle 12
+1.8- Malaria -An Example of Biological Method 13
+Chapter 2- BIODIVERSITY 21
+2.1- Biodiversity 21
+2.2- Classification 22
+2.3- Taxonomic Ranks 23
+2.4- History of Classification 25
+2.5- Domains of Living Organisms 27
+2.6- Classification of Domain Eukarya 29
+2.7- Status of Virus in Classification 30
+2.8- Binomial Nomenclature 32
+Chapter 3- THE CELL 37
+3.1- Cell 38
+3.2- Structure of Cell 38
+3.3- Structural Advantages of Plant and Animal Cells 49
+3.4- Cell Specialization 50
+3.5- Stem Cells 53
+Chapter 4- CELL CYCLE 59
+4.1- Cell Cycle 59
+4.2- Mitosis 61
+4.3- Meiosis 65
+4.4- Comparison between Meiosis and Mitosis 69
+Chapter 5- TISSUES, ORGANS, AND ORGAN SYSTEMS 75
+5.1- Levels of Organization 75
+5.2- Organs and Organ Systems in Plants 78
+5.3- Organs and Organ Systems in Humans 81
+5.4- Homeostasis 83
+
+--- Page 4 ---
+Chapter 6- BIOMOLECULES 89
+6.1- Biomolecules 89
+6.2- Carbohydrates 91
+6.3- Proteins 94
+6.4- Lipids 95
+6.5- Nucleic Acids 97
+6.6- The Working of DNA and RNA 100
+Chapter 7- ENZYMES 105
+7.1- Metabolism 105
+7.2- Enzymes 106
+7.3- Mechanism of Enzyme Action 108
+7.4- Factors that Affect the Activity of Enzymes 109
+7.5- Enzyme Inhibition 111
+Chapter 8- BIOENERGETICS 115
+8.1- ATP: The Cell's Energy Currency 116
+8.2- Photosynthesis 117
+8.3- Cellular Respiration 120
+Chapter 9- PLANT PHYSIOLOGY 129
+9.1- Nutrition in Plants 130
+9.2- Transport in Plants 132
+9.3- Transpiration 134
+9.4- Transport of Water and Salts in Plants 136
+9.5- Translocation of Food in Plants 137
+9.6- Gaseous Exchange in Plants 138
+9.7- Mechanisms for Excretion in Plants 140
+9.8- Osmotic Adjustments in Plants 142
+Chapter 10- REPRODUCTION IN PLANTS 147
+10.1- Types of Asexual Reproduction 147
+10.2- Artificial Propagation 152
+10.3- Sexual Reproduction in Plants 154
+Chapter 11- BIOSTATISTICS 163
+11.1- Introduction of Biostatistics 163
+11.2- Mean, Median, and Mode 165
+11.3- Bar Chart 167
+Glossary 173
+
+--- Page 5 ---
+Chapter 1
+THE SCIENCE OF BIOLOGY
+After studying this chapter, students will be able to:
+• Define Biology.
+• State that the Holy Quran instructs to reveal the study of life.
+• Define major fields of Biology as Botany, Zoology and Microbiology.
+• Define the sub-fields of Biology.
+• Relate that Biology connects with other natural sciences.
+• Distinguish in terms of the broad subject matter the fields (Biophysics, Biochemistry,
+Computational Biology, Biogeography, Biostatistics, Biotechnology, Bio-economics).
+• Identify the careers in Biology.
+• Explain with examples how Biology is a subset of the natural sciences and of the life
+sciences.
+• Justify with examples that science is a collaborative field that requires interdisciplinary
+researchers working together to share knowledge and critique ideas.
+• Describe the steps of the scientific method.
+• Evaluate the terms 'hypothesis', 'theory' and 'law' in the context of research in the
+natural sciences.
+
+Ever wondered how plants grow or why animals behave the way they do?
+Science is all about exploring these mysteries! It's a systematic way of
+studying the natural world through observation and experimentation. To
+make it easier to learn, science is divided into different branches like Biology,
+Physics, Chemistry, and Mathematics. In this chapter, we will dive into the
+fascinating world of Biology that's the study of living things. We will see how
+biologists use scientific method to solve biological problems.
+5
+
+--- Page 6 ---
+THE SCIENCE OF BIOLOGY
+
+1.1 - BIOLOGY AND ITS BRANCHES
+Biology is the science of life. The word "Biology" comes from two Greek words
+i.e., "bios" (life) and "logos" (study). It explores the structures, functions, and
+interactions of living organisms. Understanding Biology helps us to address
+issues related to health, food, and the environment. Biology offers a
+fascinating journey of discovery from the microscopic world of bacteria to the
+vast ecosystems of our planet.
+
+Major Fields of Biology
+Biology is a vast field that explores the incredible diversity of life on Earth. To
+better understand this complexity, scientists have divided Biology into three
+main fields:
+Zoology: It is the study of animals, including their structure, function,
+behaviour, and diversity.
+Botany: It is the study of plants, including their structure, growth,
+reproduction, and interactions with their environment.
+Microbiology: The study of microorganisms, such as bacteria and
+microscopic fungi is called microbiology. It includes the study of the
+structures, functions, habitats and reproduction of microorganisms, and their
+impacts on health and environment.
+
+Branches or Sub-Fields of Biology
+Biology is divided into different branches to better understand the aspects of
+life.
+Morphology is the study of the form and structure of organisms.
+Morphology studies the outward appearance (shape, colour, pattern, etc.) as
+well as internal structures, like organs.
+Anatomy is the branch of Biology that explores the internal physical structure
+of organisms, particularly humans. It helps in disease diagnosis, medical
+device development, and improving quality of life e.g., the study of the organs
+of the digestive system.
+
+6
+
+--- Page 7 ---
+THE SCIENCE OF BIOLOGY
+
+Physiology is the branch of Biology that deals with the functioning of body
+parts. For example, how the blood circulatory system transports vital
+substances throughout the body.
+Histology is the microscopic study of tissues. Tissues are groups of cells that
+have similar functions. Tissue examination helps in disease diagnosis, drug
+studies, and understanding organ structure and function.
+Cytology is the study of cells i.e., the
+building blocks of life. Cytologists
+unravel the fundamental structures of
+cells and their organelles. They also
+study the mechanisms of cell division.
+The human body contains over 30
+trillion cells. Various types of cells
+possess unique structures.
+Molecular Biology deals with the study of biological molecules like
+carbohydrates, proteins, lipids, and nucleic acids. Molecular biologists also
+study fundamental life processes, develop drugs, and create genetically
+modified organisms.
+Embryology is the study of the process of development of organism from
+fertilized egg. In this branch, scientists study tissue and organ formation,
+identify birth defects, and develop medical treatments.
+Genetics is the branch of Biology that deals with the study of transfer of
+characteristics from parents to offspring. In Genetics, scientists also study the
+causes of genetic diseases, and develop better varieties of plants and animals.
+Palaeontology is the branch of Biology
+that deals with the study of fossils. The
+examination of fossils helps scientists to
+know the evolutionary history of
+organisms. For example, dinosaur fossils
+provide evidence of giant reptiles that
+roamed the Earth millions of years ago.
+Fossils are the remains of plants and
+animals that were preserved in rocks and
+other geological formations.
+The oldest known fossil is a
+Cyanobacterium, estimated to be 3.5
+billion years old.
+Taxonomy is the branch of Biology that deals with the classification of
+organisms into groups on the basis of similarities and differences.
+Classification of organisms helps to organize and understand the diversity of
+life, identify new species, and study evolutionary relationships.
+
+7
+
+--- Page 8 ---
+THE SCIENCE OF BIOLOGY
+Ecology is the branch of Biology that deals with the relationships between
+organisms and their environment. Ecology helps to conserve biodiversity and
+address environmental problems. The food chain, for instance, illustrates the
+interconnectedness of organisms for energy and nutrients.
+Marine Biology is the branch of Biology that deals with the study of life in
+oceans. It helps to understand ocean biodiversity, discover new species, and
+address marine conservation issues. For example, coral reefs support a wide
+variety of marine life.
+Pathology is the study of diseases, their causes, and effects. Pathology helps
+in disease diagnosis, prevention, and treatment. For example, pathologist
+studies how the uncontrolled division and spread of cells causes cancer.
+Immunology is the branch in which we study the components of the immune
+system and their role against diseases. Immunologists study to develop
+vaccines, treat autoimmune diseases, and improve immune responses to
+infections.
+Pharmacology is the branch in which we study drugs and their effects on the
+body. This helps in the development of new drugs. For example, new
+antibiotics are developed that are used to kill bacteria and treat bacterial
+infections.
+These are just a few of the many branches of Biology. Each branch offers
+unique insights into the fascinating world of life, contributing to our
+understanding of the complexity and beauty of our planet.
+1.2- RELATION OF BIOLOGY WITH OTHER SCIENCES
+Biology is closely linked with other natural sciences such as Chemistry,
+Physics, and Earth Sciences. These connections help us understand life
+processes, environmental interactions, and the complexities of living
+organisms.
+The following are a few examples of how Biology is connected with other
+sciences.
+1. Biochemistry
+Biochemistry is the study of the structure and reactions of different chemical
+substances present in living systems. The study of the chemical reactions of
+photosynthesis and respiration are examples of Biochemistry.
+8
+
+--- Page 9 ---
+THE SCIENCE OF BIOLOGY
+
+2. Biophysics
+It deals with the study of the principles of Physics, which apply to biological
+processes. For example, in Biophysics we study the rules of lever and motion
+for understanding the function of muscles, bones and joints.
+
+3. Computational Biology
+In Computational Biology, scientists use Mathematical models, algorithms,
+and computer simulations to understand biological systems and relationships.
+It involves analysing biological data, such as sequence of amino acids in a
+protein.
+
+4. Biogeography
+It deals with the study of the distribution of living organisms in different
+geographical regions of the world. The influence of climate change on the
+distribution of organisms is also studied in Biogeography.
+
+5. Biostatistics
+It deals with the principles of
+statistics to analyse and interpret
+data related to living organisms.
+Biostatistics plays a crucial role in
+biological research, healthcare,
+and public health etc.
+
+6. Biotechnology
+It deals with the use of living
+organisms or their components to
+develop beneficial products or
+processes for various fields,
+including healthcare, agriculture,
+and environmental management.
+For example, Biotechnologists use
+bacteria for the production of
+insulin to treat diabetic patients.
+
+FIGURE 1.1: Relation of Biology with other
+sciences
+
+9
+
+--- Page 10 ---
+THE SCIENCE OF BIOLOGY
+
+7. Bio-economics
+It deals with the study of organisms from economical point of view. In bio-economics, scientists calculate the cost and profit of the biological projects e.g. production of new variety of crops.
+
+1.3- CAREERS IN BIOLOGY
+The students of Biology get a comprehension of the various phenomena of life. After their FSc with Biology, they can select further studies for diverse careers, for example:
+
+1. Medicine and Surgery
+The profession medicine deals with the diagnosis and treatment of diseases. In surgery the defective parts of the body are repaired, replaced or removed. For this profession, students need to complete a 5-year Bachelor of Medicine, Bachelor of Surgery (MBBS) degree.
+
+2. Dentistry
+Dentists specialize in oral health. They diagnose and treat dental diseases and perform surgeries. For this profession, students get a 4-year Bachelor of Dental Surgery (BDS) degree.
+
+3. Pharmacology
+Pharmacologists study the effects of drugs on human body and develop new medications. For this career,
+
+More Careers in Biology
+Career | Major Jobs
+--- | ---
+Veterinary Medicine | Diagnosis and treatment of diseases in animals and surgeries in animals
+Environmental Science | Solving issues related to pollution and natural resources
+Microbiology | Research on microorganisms to understand their impact
+Genetic Counselling | Providing support to people on genetic conditions and testing
+Nutrition and Dietetics | Advising on proper dietary habits to promote health.
+Public Health | Improving the health of communities through education, policy-making, and research.
+Biomedical Engineering | Designing and making medical equipment to improve patient care.
+Bioinformatics | Analysis of biological data by using computational tools
+
+10
+
+--- Page 11 ---
+a Bachelor of Studies (BS) degree in Pharmacy or Doctor of Pharmacy (D.
+Pharm) degree is required.
+4. Physiotherapy
+It is the therapy that is used to restore movement and physical function of
+body that has been impaired by disease or injury. Physiotherapists use
+physical exercise and physical modalities (such as massage) to improve
+patient's physical movement. To become a physiotherapist, a 4-year BS
+degree in Physical Therapy or Physiotherapy is needed.
+5. Fisheries and Wildlife
+Fisheries and wildlife departments also offer jobs to the biologists after a BS
+and Master of Studies (MS) degree in Zoology, Fisheries or Aquaculture.
+6. Agriculture
+Agricultural scientists improve farming practices, crop production, and
+sustainable agriculture techniques. A 4-year BS degree in Agriculture is
+required.
+7. Animal Husbandry
+This field involves breeding and caring for livestock to improve their quality
+and productivity. For it, students can pursue a 4-year BS degree in Animal
+Husbandry.
+8. Horticulture
+Horticulturists cultivate fruits, vegetables, flowers, and ornamental plants. A 4-
+year BS degree in Horticulture is required for it.
+9. Forestry
+Foresters manage and conserve forests and wildlife. For this profession, 4-year
+BS degree in Forestry is necessary.
+10. Farming
+The professionals of farming prepare farms e.g., animals farms, poultry farms,
+fruit farms. In such farms, they grow crops and raise animals for food and
+other products. A 4-year BS degree in Agriculture or specific farming courses
+is required for this profession.
+11
+
+--- Page 12 ---
+11. Biotechnology
+Biotechnologists use biological processes to develop products and
+technologies in medicine, agriculture, and more. A 4-year BS degree in
+Biotechnology is required for this.
+12. Forensics
+Forensic scientists analyse physical evidence from crime scenes in criminal
+investigations. A 4-year BS degree in Forensic Science is needed for this.
+
+1.4- QURANIC INSTRUCTIONS TO REVEAL THE STUDY OF LIFE
+In the Holy Quran, there are several verses that highlight the study of life.
+Here are a few Quranic guidelines that encourage exploring and reflecting on
+the study of life:
+وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ ۝
+"We made every living thing from water." (Sura: Al-Ambia, Verse: 30)
+The Quran mentions in multiple verses that all living things were created from
+water.
+Water is described as a divine blessing from Allah. The average water content
+in different organisms ranges between 60% to 90%. The above Verse hints at
+the common origin of all living things in the water.
+خَلَقَ الْإِنْسَانَ مِنْ صَلْصَالٍ كَالْفَخَّارِ
+"He made man from clay like the potter." (Sura: Al-Rehman, Verse: 14)
+By the hints given in both these Verses, we can find the events that occurred
+in the creation of human beings. We are advised to think over the possible
+ways through which such events might have occurred. Allah also hints at the
+method of the development of animals including human beings.
+ثُمَّ خَلَقْنَا النُّطْفَةَ عَلَقَةً فَخَلَقْنَا الْعَلَقَةَ مُضْغَةً
+فَخَلَقْنَا الْمُضْغَةَ عِظْمًا فَكَسَوْنَا الْعِظْمَ لَحْمًا ۝
+
+12
+
+--- Page 13 ---
+THE SCIENCE OF BIOLOGY
+
+"Then fashioned We the drop a clot, then fashioned We the clot a little lump,
+then fashioned We the little lump bones, then clothed the bones with flesh."
+(Sura: Al-Mominoon, Verse: 14)
+
+Quran also describes the common origin and modification of animals.
+وَاللَّهُ خَلَقَ كُلَّ دَابَّةٍ مِّن مَّاءٍ فَمِنْهُم مَّن يَمْشِي عَلَىٰ بَطْنِهِ وَمِنْهُم مَّن يَمْشِي عَلَىٰ رِجْلَيْنِ
+وَمِنْهُم مَّن يَمْشِي عَلَىٰ أَرْبَعٍ يَخْلُقُ اللَّهُ مَا يَشَاءُ إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ
+
+"Allah hath created every animal from water. Then some of them creep up over
+their bellies, others walk on two legs, and others on four. Allah creates what He
+pleases. Surely, Allah is most capable of everything." (Sura: Al-Nur, Verse: 45)
+
+This verse explains that Allah created early life in water (fishes) and then
+animals with limbs were evolved. Among such animals some were created
+who creep over their bellies and then some were created who walk on two
+and some on four legs.
+
+1.5- SCIENCE AS A COLLABORATIVE FIELD
+
+Science is a collaborative field in which researchers from various disciplines
+(fields) work together to solve complex problems. Interdisciplinary teams can
+tackle problems more efficiently by leveraging the strengths and expertise of
+each discipline. It often leads to quicker and sustainable solutions. Let's
+discuss a few examples of interdisciplinary collaboration in science:
+
+Human Genome Project
+The Human Genome Project aimed to sequence and
+map the entire human genome. This project was
+completed in 2003. It involved researchers from
+various disciplines, including molecular biology,
+genetics, informatics, and computer science.
+
+Climate Change Research
+Climate change requires collaboration among many
+disciplines, such as atmospheric science, ecology,
+economics, and sociology.
+
+FIGURE 1.2: The Human
+Genome Project
+
+13
+
+--- Page 14 ---
+THE SCIENCE OF BIOLOGY
+
+Medical Research
+Medical research often depends on interdisciplinary collaboration. For
+example, cancer research involves oncologists (cancer consultants), biologists,
+biochemists, geneticists, pharmacologists, and statisticians.
+
+Robotics and Artificial Intelligence (AI)
+The field of robotics and AI is highly
+interdisciplinary. It involves computer science,
+engineering, mathematics, neuroscience, and
+psychology. This collaboration has led to
+significant advancements in robotic systems,
+autonomous vehicles, machine learning and
+natural language processing.
+
+Space Exploration
+Organizations like NASA and the International
+Space Station (ISS) involve scientists from various
+fields, including astrophysics, planetary science, engineering, Biology, and
+medicine. These collaborations enable scientists to investigate the cosmos.
+
+1.6- SCIENTIFIC METHOD
+Scientists take specific steps for doing scientific work or research. These steps
+are called the scientific method. For biological research, these steps are called
+biological method. The following steps are involved in scientific method:
+
+1. Recognition of a scientific problem
+2. Observation
+3. Hypothesis
+4. Deduction
+5. Experiments
+6. Results
+
+In all branches of science, new things
+are being discovered and old
+theories are modified or replaced
+with better ones.
+
+1. Recognition of a Problem
+The first step involves identifying and defining a scientific problem (specific
+issue or phenomenon) that scientist wants to investigate. Such problem is
+either asked by someone or comes in biologist's mind by himself. For
+
+14
+
+--- Page 15 ---
+THE SCIENCE OF BIOLOGY
+example, a biologist notices that plants in an area are growing taller than
+usual. He develops a scientific problem: "What factors are responsible for the
+increased growth of these plants?" This problem becomes the starting point
+for a scientific inquiry.
+2. Observations
+Scientists make observations about the problem. They use five senses for
+making observation. They also read and study the previous researches on the
+same or related problems. Observations may be qualitative or quantitative.
+Qualitative observations involve observations that cannot be measured with
+numbers. For example, the colour and texture of a flower.
+Quantitative observations involve measurements or numerical data that can
+be expressed in terms of quantity. For example, the number of birds in a tree.
+Quantitative observations are more accurate than qualitative because
+quantitative observations are invariable, measurable and can be recorded in
+terms of numbers.
+3. Hypothesis
+On the basis of observations, scientists
+develop a statement that may prove the
+answer of the scientific problem under
+study. Such tentative answer of scientific
+problem is called hypothesis. Scientists
+make many hypotheses for a single problem. A hypothesis has the following
+characteristics:
+• It is a proposed statement to answer the problem.
+• It always matches with the available observations.
+• It can be tested through experiments.
+• There is always a way to disprove the hypothesis.
+4. Deduction
+Scientists develop logical results from their hypotheses. Such logical results of
+hypotheses are called deductions. Usually, deductions follow the pattern of
+"if-then" statements. Scientists assume that 'if' hypothesis is true 'then' what
+might be the results. For example:
+15
+
+--- Page 16 ---
+THE SCIENCE OF BIOLOGY
+● Hypothesis: "Leaf discoloration and stunted growth in a plant are
+caused by a deficiency of iron in the soil".
+● Deduction: "If iron deficiency is causing the symptoms, then adding
+iron to the soil will improve the colours of leaves and promote plant
+growth".
+5. Experiments
+It is the most basic step of scientific method. Scientists perform experiments
+to test all hypotheses. In a successful experiment, one hypothesis is proved
+correct and the alternate hypotheses are proved incorrect. The incorrect
+hypotheses are rejected and the proved one is accepted. Scientists make new
+deductions from the accepted hypothesis. Then they perform further
+experiments and confirm the correctness of hypothesis.
+Experimental Group and Control group
+When scientists do experiments, they arrange two settings. One is called "experimental
+group" and the other is called "control group".
+For example, you want to do experiment to test the necessity of carbon dioxide for
+photosynthesis. You will arrange two similar plants. You will not provide carbon dioxide to
+one plant (experimental group). While you will provide carbon dioxide to the other plant
+(control group). The necessity of carbon dioxide will be proved when photosynthesis does not
+occur in the experimental group but occurs in the control group.
+6. Results
+Scientists gather data from their experiments. They use statistical analyses and
+graphs etc. to summarize the results. Scientists also include a list of all the
+references in the summary to acknowledge the sources of information.
+Scientists publish their findings in scientific journals and books. They also
+share the findings with other scientists. For this purpose, they create a
+scientific report and give presentation in National and International meetings
+and seminars.
+1.7- THEORY AND LAW (PRINCIPLE)
+When experiments prove a hypothesis correct, scientists use such hypothesis
+for making further hypotheses. When new hypotheses are again proved by
+16
+
+--- Page 17 ---
+THE SCIENCE OF BIOLOGY
+experiments, the original hypothesis becomes a theory. A theory is supported
+by extensive evidence and is repeatedly validated by multiple researchers. For
+example, the theory of evolution explains how species change over time
+through natural selection.
+Scientists keep on testing the theories by doing experiments. They try their
+best to disprove the theory. If a theory is proved again and again by
+experiments, it becomes a law or principle. A scientific law is a uniform or
+constant fact of nature. The examples of biological laws are Hardy-Weinberg
+law and Mendel's laws of inheritance.
+Biological
+Problem
+Observations
+Law /
+Principle
+Further
+testing
+Hypotheses
+Theory /
+Solution
+Further
+testing
+Deductions
+Reporting
+Experimental
+group
+Control
+group
+Experiments
+If proved
+Results
+If not proved
+FIGURE 1.4: Flowchart of Scientific method
+1.8- MALARIA -AN EXAMPLE OF BIOLOGICAL METHOD
+Malaria is a common disease in many countries
+including Pakistan. You will know how biologists
+solved the biological problem concerning malaria.
+In human history, malaria has
+killed more people than any
+other disease.
+Biological Problem 1: What is the cause of malaria?
+1. Observations
+This disease was known to physicians of the
+ancient times (more than 2000 years ago). In the
+last part of 19th century, there were four major
+observations about malaria.
+Quinine was the only remedy
+for malaria from the 17th to
+the 20th century.
+• Malaria and marshy areas have some relation.
+• Quinine is an effective drug for treating malaria.
+• Drinking the water of marshy areas does not cause malaria.
+17
+
+--- Page 18 ---
+THE SCIENCE OF BIOLOGY
+
+● Plasmodium was seen in the blood of malarial patients.
+
+In 1878, a French army physician Laveran did research on the "cause of malaria". He took the
+blood from a malarial patient and examined it under microscope. He noticed some
+microorganisms in the blood. The microorganism was given a name - Plasmodium.
+
+2. Hypothesis
+Biologists thought on these observations and discoveries and developed a
+hypothesis i.e. "Plasmodium is the cause of malaria"
+
+3. Deduction
+They developed a logical result (deduction) by taking this hypothesis as true.
+The deduction was; "If Plasmodium is the cause of malaria, then all malarial
+patients should have Plasmodium in their blood."
+
+3. Experiment and Results
+In order to test the deduction, biologists
+performed experiments. They examined the blood
+samples of 100 malarial patients and 100 healthy
+persons under microscope. The following was the
+result of these experiments;
+
+In these experiments, the
+malarial patients were the
+experimental group while the
+healthy persons were the
+control group.
+
+● Most of the malarial patients had Plasmodium in their blood.
+The result proved that the hypothesis "Plasmodium is the cause of malaria"
+was true.
+
+Biological Problem 2: How Plasmodium gets into the blood of
+man?
+The next biological problem was to learn about "how Plasmodium gets into
+the blood of man". Biologists were having following observations;
+
+● Malaria is associated with marshes.
+● Drinking water of marshes did not cause malaria.
+When biologists considered these observations, they thought that Plasmodium
+was not in the marsh water.
+
+18
+NOT FOR SALE-PESRP
+
+--- Page 19 ---
+THE SCIENCE OF BIOLOGY
+
+1. Observations
+In 1883, a physician, A. F. A. King, listed 20 observations. Some important
+observations of King were:
+● People who slept outdoors had more chances to get malaria than
+those who slept indoors;
+● People who slept under fine mosquito nets had less chances for
+getting malaria than those who did not use such nets;
+● Individuals who slept near a smoky fire usually did not get malaria.
+2. Hypothesis
+On the basis of these observations King suggested a hypothesis: "Mosquitoes
+transmit Plasmodium and so are involved in the spread of malaria."
+3. Deduction
+Following deduction was made from this hypothesis.
+"If mosquitoes are involved in the spread of malaria, then Plasmodium should
+be present in mosquitoes."
+3. Experiment and Results
+In order to test the above deduction,
+Ronald Ross performed important
+experiments in 1880s. He was a British
+army physician who was working in
+India.
+He allowed a female Anopheles mosquito
+to bite a malarial patient. He killed this
+mosquito and found Plasmodium
+multiplying in its stomach. As the next
+experiment, he thought to allow an
+infected mosquito (having Plasmodium)
+to bite a healthy person. If the
+hypothesis was true, the healthy person would have got malaria. But he did
+not use human beings for such risky experiment.
+Ross performed his experiment again but used sparrows instead of man. He
+allowed female Culex mosquitoes to bite a sparrow suffering from malaria.
+Then he studied some of these mosquitoes at different times. He found that
+19
+FIGURE 1.5: Ronald Ross with his
+experimental set-up
+
+--- Page 20 ---
+THE SCIENCE OF BIOLOGY
+
+Plasmodium multiplied in the walls of the mosquito's stomach and then
+moved into its salivary glands. He allowed some infected mosquitoes to bite
+healthy sparrows. Ross found that these healthy sparrows got malaria. When
+he examined the blood of these sparrows, he found many Plasmodia in it. So,
+it proved the hypothesis; Mosquitoes transmit Plasmodium. So, mosquitoes are
+involved in the spread of malaria.
+
+Aedes mosquito transmits dengue fever.
+
+Experiments on Human Beings
+In the end, experiments were performed on human beings to test this
+hypothesis. In 1898, Italian biologists allowed an Anopheles mosquito to bite a
+malarial patient. The infected mosquito was then allowed to bite a healthy
+man. This person later became ill with malaria. In this way, it was confirmed
+that mosquitoes transmit Plasmodium and so are involved in the spread of
+malaria.
+
+Culex
+Sparrow
+got
+malaria
+
+Healthy
+sparrow
+
+Sparrow
+ill with
+malaria
+
+Anopheles
+Man
+got
+malaria
+
+Healthy
+man
+
+Man
+ill with
+malaria
+
+FIGURE 1.6: Malaria in sparrow and man is transmitted by Culex and Anopheles
+mosquitoes respectively
+
+20
+
+--- Page 21 ---
+THE SCIENCE OF BIOLOGY
+
+KEY POINTS
+
+● Biology is the study of life. It deals with the structure of living things and
+the processes that occur in them.
+● Major fields of Biology are Zoology (study of animals), Botany (study of
+plants) and Microbiology (study of microorganisms).
+● The main sub-fields or branches of Biology include:
+
+Branch Study of;
+Cytology Cells
+Histology Tissues
+Morphology Form and structure of organisms
+Anatomy Internal physical structure of organisms
+Physiology Functioning of body parts
+Embryology Development of organism from fertilized egg
+Genetics Transfer of characteristics from parents to offspring
+Molecular Biological molecules like carbohydrates, proteins, lipids, and
+Biology nucleic acids
+Palaeontology Fossils
+Taxonomy Classification of organisms
+Ecology relationships between organisms and their environment
+Marine Biology Life in oceans
+Pathology Diseases, their causes, and effects
+Immunology Components of immune system and their role against
+diseases
+Pharmacology Drugs and their effects on the body
+
+● Students of Biology can adopt careers like medicine and surgery, fisheries,
+agriculture, animal husbandry, biotechnology, horticulture, forestry and
+forensics.
+● The scientific method involves basic steps like recognition of scientific
+problem, taking observations, making hypothesis, making deductions,
+performing experiments and summarizing and reporting results.
+● A hypothesis is a tentative answer to the scientific problem.
+● Deduction is the logical result of hypothesis.
+
+21
+
+--- Page 22 ---
+THE SCIENCE OF BIOLOGY
+• A scientific theory is an explanation based on the facts that have been
+repeatedly confirmed through experiments.
+• If a theory is proved again and again by experiments, it becomes a law or
+principle.
+• A scientific law is a uniform or constant fact of nature.
+
+EXERCISE
+A. Select the correct answers for the following questions.
+1. Which branch of Biology focuses on the study of the structure and
+function of cells?
+a) Cytology b) Microbiology
+c) Histology d) Ecology
+2. The study of the processes of heredity and variation in living organisms is
+known as:
+a) Ecology b) Genetics
+c) Anatomy d) Embryology
+3. Insulin made through bacteria is an example of the technique of:
+a) Parasitology b) Biotechnology
+c) Biochemistry d) Histology
+4. Heart pumps blood, stomach digests food, and kidneys excrete wastes.
+The statement comes from.
+a) Physiology b) Anatomy
+c) Morphology d) Histology
+5. Which branch of Biology involves the study of the classification of
+organisms?
+a) Taxonomy b) Physiology
+c) Palaeontology d) Biogeography
+6. Which step comes between making hypothesis and doing experiments?
+a) Making deductions b) Making observations
+c) Summarizing results d) Analysing data
+
+22
+
+--- Page 23 ---
+THE SCIENCE OF BIOLOGY
+
+7. Which of the following is NOT a characteristic of the scientific method?
+a) It relies on evidence
+b) It involves formulating hypotheses
+c) Hypothesis will always be correct
+d) It requires rigorous testing
+
+8. Choose the correct sequence of steps of scientific method?
+a) Observations – hypothesis – deduction – experiments
+b) Observations – hypothesis – law – theory
+c) Hypothesis – observations – deduction – experiments
+d) Law – theory – deduction – observations
+
+9. People who slept near smoky fire had less chance to suffer from malaria.
+Why?
+a) Smoke kills Plasmodium in their blood
+b) Fire increases temperature and Plasmodium are killed in air
+c) Mosquitoes cannot tolerate smoke and are repelled
+d) Smoke kills Plasmodium present in mosquitoes
+
+10. Experiments are very important in scientific method because a researcher:
+a) Always gets correct results
+b) Disproves many hypotheses and gets some hypothesis proved
+c) Is sure that he will prove the hypotheses
+d) Gets a chance to work in the laboratory
+
+B. Write short answers:
+1. Define the following branches of Biology.
+Genetics, Anatomy, Palaeontology, Marine Biology, Pathology
+2. Which branch of Biology involves the study of the development of
+organisms from fertilization to birth or hatching?
+3. How is the profession of medicine and surgery different from animal
+husbandry?
+4. Differentiate between Morphology and Physiology
+5. What is Computational Biology?
+6. What is the role of observation and experimentation in the scientific
+method?
+
+23
+
+--- Page 24 ---
+THE SCIENCE OF BIOLOGY
+
+1. Link the study of Biology with that of Physics, Chemistry, Statistics,
+Geography, Economics and Computer Science.
+2. Explain how the study of Biology can lead to different professional studies.
+3. Science is a collaborative field in which scientists work together to share
+knowledge. Prove this statement by giving examples.
+4. How a hypothesis is converted to theory, law and principle?
+5. What are the basic steps a scientist adopts in order to solve a scientific
+problem?
+6. Describe the work of different scientists in discovering the cause of
+malaria.
+7. Write a descriptive note on the experiments performed by Ross.
+
+D. Inquisitive questions.
+
+1. Why is it important to classify biology into different branches such as botany,
+zoology, and microbiology? How does specialization benefit scientific
+research?
+2. How can a scientist apply the scientific method to confirm an observation
+that a certain plant species grows more quickly in shady places than in direct
+sunlight?
+
+24
+NOT FOR SALE-PESRP
+
+--- Page 25 ---
+Chapter 2
+BIODIVERSITY
+After studying this chapter, students will be able to:
+• Define biodiversity and classification.
+• Describe advantages of classification.
+• List the taxonomic ranks of classification.
+• Discuss the history of classification schemes.
+• List the three distinct domains into which living organisms are broadly classified into.
+• Describe the complications of classifying viruses.
+• Outline the binomial nomenclature system.
+
+Our planet is home to a vast variety of organisms, from tiny insects to towering trees. This variety is essential for the health and balance of our world. It provides us with food, medicine, and clean air. In this chapter, we will explore the variety of organisms and the method of classifying them into groups.
+
+2.1- BIODIVERSITY
+Biodiversity means the variety of organisms in a particular area. Biodiversity of an area is measured by considering the number of different kinds of organisms and the variation within each kind.
+
+Biologists have discovered and classified almost two million kinds of organisms. However, they estimate that the total kinds of organisms on Earth is much greater. Biodiversity is not evenly spread out. The biodiversity in a place depends on factors like climate, altitude, and soil type. Tropical regions have more biodiversity than polar regions.
+
+25
+
+--- Page 26 ---
+BIODIVERSITY
+
+Importance of Biodiversity
+Biodiversity provides many essential services for
+humans and the planet. Here are some key
+benefits of biodiversity:
+Ecosystem stability: Biodiversity helps to
+maintain the balance of ecosystems. It plays
+important role in biogeochemical cycles such as
+carbon cycle, and nitrogen cycle.
+Climate regulation: Plants and algae absorb
+carbon dioxide. It helps to keep the climate
+balanced.
+Natural resources: Biodiversity provides a vast
+array of resources, from food and medicine to
+building materials and fuel.
+Economic benefits: Biodiversity supports different industries, including
+agriculture, tourism, and pharmaceuticals.
+
+2.2- CLASSIFICATION
+Biologists have identified about 02 million kinds
+of organisms. Out of these 0.5 million are the
+kinds of plants and 1.5 million are the kinds of
+animals. It is only a small percentage of the total
+kinds, which live on Earth. Every year, biologists
+discover thousands of new kinds of organisms. To
+better study such a large collection of organisms,
+biologists classify them. Classification is the process in which organisms are
+divided into groups and subgroups on the basis of similarities and differences
+found in them.
+Aims and Principles of Classification
+The main aims of classification are;
+a. To determine similarities and differences among organisms so that they
+can be studied easily
+b. To find the evolutionary relationships among organisms
+
+22, May
+International
+Biodiversity Day
+"The United Nations has
+designated May 22nd as
+International Biodiversity Day.
+It is celebrated to promote the
+protection of biodiversity.
+
+Some people don't respect
+biodiversity on the grounds
+that it is useful for humans.
+Rather, they respect
+biodiversity on aesthetic and
+moral grounds.
+
+26
+
+--- Page 27 ---
+BIODIVERSITY
+Biologists classify organisms into groups and subgroups on the basis of similar
+physical characteristics. In recent times, they also take help from genetics. They
+find the genetic similarities and differences among organisms. Then they use
+this information to know similarities and differences in their structures and
+functions.
+Advantages of Classification
+• Classification allows biologists to group similar organisms together,
+making it easier to identify and understand their characteristics,
+relationships, and evolutionary history. It helps us understand the vast
+diversity of living organisms on Earth.
+• Classification provides a framework for studying and comparing
+different species.
+• It explains the inter-relationship amongst various organisms.
+• It helps in the identification of new species and in understanding their
+evolutionary relationships.
+• Classification provides a common language for biologists around the
+world, enabling effective communication in the study of organisms.
+Overall, classification is crucial for our understanding of the natural world and
+for the conservation and management of biological diversity.
+2.3- TAXONOMIC RANKS
+The groups into which organisms are classified are known as taxonomic ranks
+or taxa (singular "taxon"). The Swedish botanist Carl Linnaeus devised the
+Linnaean system of taxonomic ranks in 1735. In this system, Linnaeus suggested
+seven taxonomic ranks i.e., kingdom, phylum (division), class, order, family,
+genus and species. In 1977, the rank of domain was added to this system. The
+taxonomic ranks are defined as below:
+Domain: The highest taxonomic rank is domain. All organisms are divided into
+three domains: Archaea, Bacteria, and Eukarya.
+Kingdom: Domain is further divided into kingdoms. For example, the domain
+Eukarya is divided into four kingdoms i.e., Animalia, Plantae, Fungi, Protista.
+27
+
+--- Page 28 ---
+BIODIVERSITY
+
+Phylum (Division: for plants and fungi): Each
+kingdom is subdivided into related phyla or
+divisions.
+Class: Each phylum/division is divided into
+related classes.
+Order: Each class is further divided into related
+orders.
+Family: Each order is broken down into related
+families.
+Genus: Each family is divided into related
+genera (singular genus).
+Species: It is the lowest level of classification. A
+species is a group of similar organisms that can
+interbreed and produce fertile (capable of
+reproduction) offspring.
+
+Organisms
+Domain
+Kingdom
+Phylum
+Class
+Order
+Family
+Genus
+Species
+
+FIGURE 2.1: Taxonomic ranks
+
+Table : Classification of fruit fly, human and pea
+
+Taxonomic Rank | Fruit fly | Human | Pea
+--- | --- | --- | ---
+Domain | Eukarya | Eukarya | Eukarya
+Kingdom | Animalia | Animalia | Plantae
+Phylum or Division | Arthropoda | Chordata | Magnoliophyta
+Class | Insecta | Mammalia | Magnoliopsida
+Order | Diptera | Primates | Fabales
+Family | Drosophilidae | Hominidae | Fabaceae
+Genus | Drosophila | Homo | Pisum
+Species | Drosophila melanogaster | Homo sapiens | Pisum sativum
+
+28
+NOT FOR SALE-PESRP
+
+--- Page 29 ---
+BIODIVERSITY
+
+2.4- HISTORY OF CLASSIFICATION
+The history of the classification system can be traced back to ancient times.
+
+• The Greek philosopher Aristotle (384-322 BC) was the first who classified organisms into two groups i.e., plants and animals.
+• The Arab scholar Abu Usman Umer Al-Jahiz (781-869 AD) described the characteristics of 350 species of animals. He wrote a lot about the life of ants.
+• The Italian botanist Andrea Caesalpinia(1519-1603 AD) divided plants into fifteen groups and called them genera.
+• The French botanist Tournefort (1656-1708 AD) introduced the taxa of class and species.
+• The Swedish biologist Carl Linnaeus (1707-1778 AD) created a taxonomic hierarchy of organisms with seven taxa i.e., kingdom, phylum, class, order, family, genus, and species.
+
+(a) Two-Kingdom Classification System
+It was the earliest classification system in which all organisms were classified into two kingdoms i.e., Plantae and Animalia. The organisms that can prepare their own food (autotrophs) were classified in the kingdom plantae. On the other hand, the organisms that cannot make their own food (heterotrophs) were classified in kingdom animalia. According to this system, prokaryotes (bacteria, archaea) and fungi were members of kingdom plantae.
+
+Taxonomists found this system unworkable because many unicellular organisms like Euglena have both plant-like (presence of chlorophyll) and animal-like (heterotrophic mode of nutrition in darkness and lack of cell wall) characteristics. So, a separate kingdom was proposed for such organisms. This system also did not clear the difference between prokaryotes (bacteria and archaea) and eukaryotes.
+
+29
+
+--- Page 30 ---
+BIODIVERSITY
+
+(b) Three-Kingdom Classification System
+In 1866, the German zoologist Ernst Hackel proposed a third kingdom i.e.,
+Protista for Euglena-like organisms. He also included prokaryotes (bacteria and
+archaea) in the kingdom Protista. In this system, fungi were still included in the
+kingdom Plantae. Some taxonomists disagreed about the position of fungi in
+kingdom Plantae. Fungi resemble plants in many ways but are heterotrophs
+which get their food by absorption. They do not have cellulose in their cell walls
+but possess chitin.
+
+(c) Five-Kingdom Classification System
+In 1937, French biologist E-Chatton suggested the terms "Prokaryotic" to
+describe bacteria and "Eukaryotic" to describe protista, fungi, animals and
+plants. In 1969, American ecologist Robert Whittaker introduced the five-
+kingdom classification system. This system is based on;
+• The levels of cellular organization i.e. prokaryotic (bacteria, archaea),
+unicellular eukaryotic (Protista) and multicellular eukaryotic (fungi,
+plants and animals)
+• The modes of nutrition i.e. photosynthesis, absorption, and ingestion.
+On this basis, organisms were classified into five kingdoms: Monera, Protista,
+Fungi, Plantae and Animalia. In 1988, American biologists Margulis and
+Schwartz modified the five-kingdom classification of Whittaker. They
+considered genetics along with cellular organization and mode of nutrition in
+classification. They classified the organisms into the same five kingdoms as
+proposed by Whittaker.
+
+(d) Three Domain Classification System
+In 1977, American microbiologist Carl Woese (1928-2012) added a taxon i.e.,
+domain above kingdom. He classified organisms into three domains i.e.,
+Archaea, Bacteria, and Eukarya. It was actually a division of the prokaryotes in
+two domains i.e., Archaea and Bacteria. While all eukaryotes were placed in a
+single domain i.e., Eukarya. This classification is based on the differences
+between Archaea and Bacteria.
+
+NOT FOR SALE-PESRP 30
+
+--- Page 31 ---
+BIODIVERSITY
+
+(a) 2-Kingdom System
+Kingdom
+Plantae
+Kingdom
+Animalia
+
+(b) 3-Kingdom System
+Kingdom
+Protista
+Kingdom
+Plantae
+Kingdom
+Animalia
+
+(c) 5-Kingdom System
+Kingdom
+Monera
+Kingdom
+Protista
+Kingdom
+Plantae
+Kingdom
+Fungi
+Kingdom
+Animalia
+
+(d) 3-Domain System
+Archaea
+Bacteria
+Eukarya
+Kingdom
+Archaebacteria
+Kingdom
+Eubacteria
+Kingdom
+Protista
+Kingdom
+Plantae
+Kingdom
+Fungi
+Kingdom
+Animalia
+
+FIGURE 2.2: Different Classification Systems
+
+2.5- DOMAINS OF LIVING ORGANISMS
+The following are the main characteristics of the three domains of organisms.
+
+1- Domain Archaea
+These are the most primitive organisms on Earth. They are prokaryotes but their cell wall does not contain peptidoglycan but is made of various polypeptides and proteins. Their rRNA (ribosomal RNA) resembles more to eukaryotes than to bacteria. Their cell membrane contains unique lipids which enable them to live in extreme environments e.g., hot springs, salt lakes, and acidic or alkaline waters. However, they also exist in more common environments like soil and oceans. Some archaea obtain energy from inorganic compounds such as sulphur or ammonia. Their other groups perform photosynthesis but do not produce oxygen.
+
+FIGURE 2.3: Diversity in domain Archaea
+
+31
+NOT FOR SALE-PESRP
+
+--- Page 32 ---
+BIODIVERSITY
+There is one kingdom in domain Archaea i.e., kingdom Archaebacteria (ancient
+bacteria). Examples of archaebacteria include Methanogens (produce methane
+as a by-product of their metabolism), Halophiles (found in extremely salty
+environments), Thermophiles (found in hot springs), Acidophiles (found in
+extremely acidic environments).
+
+2- Domain Bacteria
+This domain contains bacteria and cyanobacteria. They are also prokaryotes.
+The cell wall is made of peptidoglycan. They are found in all environments
+including soil, water, air, and in the bodies of organisms. They are unicellular.
+Many live solitary although some form chains, clusters, or colonies of cells. Most
+are heterotrophic but some have chlorophyll and carry out photosynthesis. This
+domain contains kingdom Eubacteria (true bacteria). Some bacteria cause
+diseases. Many bacteria are beneficial e.g., decomposer bacteria play important
+role in nutrient recycling.
+
+3. Domain Eukarya
+The domain includes all unicellular and multicellular eukaryotes. They have
+complex eukaryotic cells with nucleus and other membrane-bound organelles.
+This domain contains kingdoms protista, fungi, plantae and animalia.
+
+Bacteria
+Bacterial cells are smaller than
+Eukarya cells and have no
+nucleus.
+
+Archaea
+Archaea cells have a distinctive
+chemistry and can survive
+extreme environments.
+
+Eukarya
+Eukarya cells are larger and
+contain more complex
+structures.
+
+FIGURE 2.4: Three Domains
+
+32
+
+--- Page 33 ---
+BIODIVERSITY
+
+2.6- CLASSIFICATION OF DOMAIN EUKARYA
+
+(a) Kingdom Protista
+Kingdom Protista includes eukaryotes
+which are unicellular or colonial or
+filamentous or simple multicellular. Simple
+multicellular means that they do not have
+multicellular sex organs. There are three
+types of protists.
+
+Certain protists are parasitic and cause
+diseases. For example, Plasmodium
+causes malaria and Entamoeba causes
+a type of dysentery called amoebic
+dysentery.
+
+Plant-like protists (called algae) have cell walls made of cellulose. They have
+chlorophyll in chloroplasts and are autotrophs. Euglena and diatoms are
+common examples. Animal-like protists (called protozoans) are heterotrophs
+and ingest food. Their cells have no cell wall. Amoeba and Paramecium are
+common examples. Fungus-like protists absorb nutrients from decaying
+organic matter. Their cell walls are made of cellulose instead of chitin. Slime
+molds and water molds are examples.
+
+Euglena
+Paramecium
+Slime mold
+Water mold
+FIGURE 2.5: Common protists
+
+(b) Kingdom Fungi
+This kingdom consists of fungi. They are
+heterotrophic. Fungi get nutrients in a
+unique way. They do not ingest food like
+animals and some protists. They absorb
+food from decaying matter present in their
+surroundings. Fungi are eukaryotic and
+have cell wall around their cells. Their cell wall is made of chitin (a
+polysaccharide). Most of the fungi are multicellular e.g., mushrooms, rusts,
+smuts and molds while a few are unicellular e.g., yeast.
+
+Some fungi are used in the production
+of bread, cheese and beer. An
+antibiotic, called penicillin, is derived
+from the fungus Penicillium.
+
+33
+
+--- Page 34 ---
+BIODIVERSITY
+Smut fungi on leaf Toadstool Bracket fungi Sweet Tooth Fungi
+FIGURE 2.6: Common fungi
+(c) Kingdom Plantae
+It includes plants which are eukaryotic, multicellular organisms with cell walls made of cellulose. They are autotrophic and prepare food through photosynthesis. All plants have multicellular sex organs. During sexual reproduction, they form embryos. Asexual reproduction through vegetative parts is also common. Examples are mosses, ferns, conifers and flowering plants.
+Moss Fern Conifer Flowering plant
+FIGURE 2.7: Common plants
+(d) Kingdom Animalia
+This kingdom includes animals which are eukaryotic, multicellular and heterotrophic. They develop from embryos. They ingest food and digest it within their bodies.
+Vertebrates and invertebrates are included in kingdom Animalia.
+2.7- STATUS OF VIRUS IN CLASSIFICATION
+Viruses are ultramicroscopic creatures that are at the borderline of living and non-living. They are acellular i.e., they are not made of cells and do not have organelles. A virus consists of nucleic acid (DNA or RNA) surrounded by a protein coat. They cannot run metabolism. For the synthesis of their proteins and to increase in number, viruses become parasites in organisms (plants,
+34
+
+--- Page 35 ---
+BIODIVERSITY
+animals, and bacteria). Viruses are not included in the classification system
+because they lack any of the characteristics of the three domains of life.
+
+FIGURE 2.8: Two common viruses - Left; A bacteriophage (virus which attacks bacteria)
+and Right; Influenza virus
+
+Prions and viroids are also acellular particles
+and are also not included in classification
+system. Prions are composed of protein only
+and Viroids are composed of circular RNA only.
+Both these particles cause infectious diseases in
+certain plants. They are also a cause of cancer.
+
+Table : Characteristics of the Domains and Kingdoms of Life
+Domain Archaea Bacteria Eukarya
+Kingdom Archaebacteria Eubacteria Protista Fungi Plantae Animalia
+Cell Type Prokaryotic Eukaryotic Eukaryotic Eukaryotic Eukaryotic
+Nuclear Absent Present Present Present Present
+Envelope
+Cell Wall Archaebacteria: polypeptides Present in Chitin Cellulose and Absent
+and proteins some, various other
+Eubacteria: peptidoglycan types polysaccharides
+Mode of Autotroph or heterotroph Autotroph or Absorptive Autotroph Ingestive
+Nutrition heterotroph, heterotroph heterotroph
+or
+combination
+Multi - Absent in all Absent in Present in Present in all Present in
+cellularity most most all
+
+35
+
+--- Page 36 ---
+BIODIVERSITY
+
+Coronavirus is a virus, identified in late 2019 in Wuhan, China. It caused a pandemic of
+respiratory illness, called COVID-19. The virus primarily spreads through respiratory droplets
+when an infected person coughs, sneezes, talks, or breathes. It can also spread by touching
+surfaces contaminated with the virus. Wearing a mask over nose and mouth can help to
+prevent the spread of disease. Common symptoms of this disease include fever, cough,
+shortness of breath, fatigue, body aches, loss of taste or smell, sore throat, and headache. In
+some cases, it can lead to severe respiratory problems, especially in older adults and people
+with underlying health conditions. Washing hands frequently with soap for at least 20
+seconds or use of hand sanitizer with at least 60% alcohol can also prevent the spread of
+disease. Vaccination plays a crucial role in protecting from COVID-19. Vaccines help immune
+system to recognize and fight the virus, reducing the severity of the disease.
+
+2.8- BINOMIAL NOMENCLATURE
+The great Swedish biologist Carl Linnaeus was the founder of the system of giving
+scientific names to organisms. The scientific name of an organism consists of two parts.
+The first part is the name of the genus to which the organism belongs. The second
+part is the name of the species. The system of scientific naming of organisms is termed
+as binomial nomenclature.
+
+Common Name Scientific Names
+Onion Allium cepa
+Potato Solanum tuberosum
+Tomato Solanum esculentum
+Honeybee Apis cerana
+Tiger Panthera tigris
+Human being Homo sapiens
+
+Significance of Binomial nomenclature
+• In binomial nomenclature, two organisms cannot have the same name.
+The words of scientific name are taken from Latin language (spoken by
+no country) so that no country is favoured. The scientific name of an
+organism is same anywhere in the world. This system provides a
+standard way of communication, whether the language of a particular
+biologist is Chinese, Arabic, Spanish, or English.
+
+NOT FOR SALE-PESRP 36
+
+--- Page 37 ---
+BIODIVERSITY
+
+● Various regions have different names for the same organism e.g. the
+common name of onion in Urdu is ‘Piyaz’ but in different regions of
+Pakistan it is also known as ‘ganda’ or ‘bassal’ or ‘vassal’. In other
+countries it has other sets of names.
+● In some cases, several different organisms are called by the same
+common name, e.g. ‘blue bell’ is used for dozens of plants with bell
+shaped flowers. Similarly, ‘black bird’ is used for crow as well as for raven.
+● Common names have no scientific basis. For example; a fish is a
+vertebrate animal with a backbone, fins and gills. But several common
+names of ‘silver fish’, ‘cray fish’, ‘jellyfish’, and ‘star fish’ do not fit to the
+true definition of fish.
+
+Rules of Binomial nomenclature
+The scientific naming of an organism is done in accordance with some
+international rules. Some important rules of binomial nomenclature are:
+1. For scientific naming, words are taken from Latin language.
+2. Every scientific name has two parts. The genus name always comes first
+followed by the species name.
+3. Every scientific name should have to be unique because the same name
+cannot be used for naming two different organisms.
+4. The first part of the name i.e. genus name should begin with a capital
+letter. The second part of the name i.e. species name should begin with
+small letter.
+5. At the time of printing of a scientific name, it should be typed in Italics.
+6. When a scientific name would be hand written, two parts of it should be
+separately underlined.
+
+37
+
+--- Page 38 ---
+BIODIVERSITY
+
+KEY POINTS
+• Biodiversity is a measure of the variety of living organisms present in
+different ecosystems including terrestrial, marine and desert ecosystems.
+• Classification is the process in which organisms are divided into groups and
+subgroups on the basis of similarities and differences found in them.
+• The groups into which organisms are classified are known as taxonomic
+ranks or taxa (singular "taxon").
+• The highest level of classification is the domain.
+• Living organisms are broadly classified into three domains: Archaea,
+Bacteria, and Eukarya.
+• The members of kingdom protista are unicellular or simple multicellular
+organisms and have eukaryotic cells.
+• Fungi are eukaryotic heterotrophic organisms which absorb food.
+• Plants are eukaryotic multicellular autotrophs and have multicellular sex
+organs.
+• Animals are eukaryotic multicellular heterotrophs which ingest food and
+digest it in specialized cavities.
+• Viruses lack any of the characteristics of the three domains or six kingdoms
+of life; therefore, they are not included in the classification system.
+• The scientific name of every organism consists of two parts; first is the name
+of the genus and second is the name of its species.
+
+EXERCISE
+A. Select the correct answers for the following questions.
+1. Which of the following taxonomic ranks represents the broadest rank?
+a) Species b) Genus
+c) Kingdom d) Domain
+2. Which characteristics is unique to organisms in the domain Archaea?
+a) Cell walls made of peptidoglycan
+b) Presence of a nucleus
+c) Ability to live in extreme environments
+38
+
+--- Page 39 ---
+d) Lack of ribosomes
+3. Which of these statements is NOT related to bacteria?
+a) Do not have a nucleus.
+b) Cell wall made of peptidoglycan
+c) Most are heterotrophic
+d) Have chlorophyll in their chloroplast.
+4. Which of these organisms belongs to the domain Eukarya?
+a) Escherichia coli
+b) Yeast
+c) Coronavirus
+d) None of these
+5. Which of the following is a key characteristic that distinguishes eukaryotic
+cells from prokaryotic cells?
+a) Lack of a cell wall
+b) Presence of a nucleus
+c) Absence of ribosomes
+d) Smaller size
+6. Which kingdom includes organisms that are primarily unicellular,
+eukaryotic, and often heterotrophic?
+a) Archaea
+b) Protista
+c) Fungi
+d) Plantae
+7. Why are fungi included in heterotrophic organisms?
+a) Have chitin in cell wall
+b) Absorb nutrients
+c) Reproduce by spores
+d) Cannot prepare food
+8. Why it is impossible to classify viruses within traditional biological
+kingdoms?
+a) They lack cellular structure and organelles.
+b) They cannot perform photosynthesis.
+c) They are smaller in size than bacteria.
+d) They are parasites.
+9. Which of the following is the correct way for writing the scientific name of
+humans?
+a) Homo sapiens
+b) Homo sapiens
+c) Homo Sapiens
+d) homo sapiens
+10. Which information you can get if you know the scientific name of an
+organism?
+a) Kingdom and phylum
+b) Phylum and genus
+c) Genus and species
+d) Class and species
+39
+
+--- Page 40 ---
+BIODIVERSITY
+B. Write short answers.
+1. What is the term used to describe the variety of organisms in ecosystems?
+2. How is the biodiversity crucial for humans and for the planet Earth?
+3. What are the seven taxonomic ranks used in the Linnaean system?
+4. Write the taxonomic ranks of lion and corn?
+5. What are the basic differences between archaea and bacteria?
+6. What are the shortcomings of the three-kingdom classification system?
+7. Which kingdom includes organisms that are multicellular and
+heterotrophic, and lack cell walls?
+8. Enlist the distinguishing characteristics of fungi.
+9. List the three domains that encompass all living organisms.
+10. Why cannot we classify viruses in any kingdom?
+11. How does binomial nomenclature facilitate clear communication about
+organisms across different languages?
+C. Write answers in detail.
+1. Discuss biodiversity and its significance in maintaining the health of
+ecosystems.
+2. Explain the importance of classification in biology and how it helps us
+understand the relationships between different organisms.
+3. Describe the Linnaean system of classification in detail, stating the seven
+taxonomic ranks and their relationships.
+4. Compare and contrast the domains Archaea and Bacteria, focusing on their
+key characteristics.
+5. Describe the diagnostic characteristics of the four kingdoms within the
+domain Eukarya.
+6. Discuss the challenges of classifying viruses within the traditional three
+domains of life.
+7. Explain the rules and guidelines for suggesting scientific names to
+organisms.
+D. Inquisitive questions.
+1. How might placing an organism in the incorrect taxonomic group
+affect conservation or scientific studies?
+2. Imagine you discover a new organism. What steps would you take to
+classify and name it according to the principles of binomial
+nomenclature?
+40
+
+--- Page 41 ---
+Chapter 3 THE CELL
+After studying this chapter, students will be able to:
+• Describe cell as the basic unit of life.
+• Compare with diagrams the structure of animal and plant cells.
+• Sketch different sub-cellular organelles and outline their roles.
+• Identify different types of cells (mesophyll cell, epidermal cell, neurons, muscle, red blood
+cell, liver cell) and sketch their structures.
+• Describe the concept of division of labour and how it applies within cells (across
+organelles) and in multicellular organisms (across cells)
+• Describe cell specialization.
+• Define stem cells as unspecialized cells.
+Have you ever wondered which
+tiny building blocks make up all
+living things? Cells are the
+microscopic structures that form
+the foundation of life. Cells are
+the units that carry out all the
+functions necessary for life. In
+this chapter, we will explore the
+fascinating world of cells,
+uncovering their intricate
+structures and vital roles in the
+living world.
+Cell is like a City
+A cell is like a busy city. For example, in a cell
+there are structures that produce energy (like
+power plants of the city), some structures process
+and transport materials (like roads and delivery
+services), and other structure remove or break
+wastes (like waste disposal units). Finally, just like
+a city has a government, a cell has a nucleus that
+directs its activities, by giving instructions for
+every function of the cell.
+41
+NOT FOR SALE-PESRP
+
+--- Page 42 ---
+THE CELL
+
+3.1- CELL
+The cell is the basic unit of life. Just as bricks are the building blocks of a
+house, cells are the building blocks of living organisms, including plants,
+animals, and humans. Every living thing, from the smallest bacterium to the
+largest whale, is made of cells.
+Most of the cells are very small, and cannot be
+seen with the naked eye. Despite their size,
+cells are very complex and carry out all
+essential functions to keep living things alive
+and functioning.
+
+Some cells are large enough to
+be seen with naked eye e.g., the
+egg cell of ostrich, a unicellular
+green algae Acetabularia, and a
+unicellular giant Amoeba.
+
+3.2- STRUCTURE OF CELL
+The basic structure of a cell was discovered by
+an English scientist Robert Hooke. In 1665,
+using a simple microscope, Hooke examined a
+thin slice of cork and discovered tiny, box-like
+structures that he called "cells." He could not
+study the details of the internal structure of cell.
+However, in the 19th century the quality of
+microscope improved. In 1831, while studying
+plant cells under a microscope, a Scottish
+scientist, Robert Brown observed the "nucleus". After that, many organelles
+were discovered in coming years. In the following paragraphs we will study
+the structures present in cells and their functions.
+
+There are two basic types of
+cells: prokaryotic and eukaryotic.
+Prokaryotic cells are simple and
+do not have membrane-bound
+organelles. Eukaryotic cells are
+more complex and have
+membrane-bound organelles.
+
+Cell Wall
+The cells of bacteria, fungi, plants and
+some protists (algae) have a rigid non-
+living wall around cell membrane. It is
+called cell wall. It provides shape, strength,
+protection and support to the inner living
+matter (protoplasm) of the cell. The plant
+cell wall is made of three layers i.e., middle
+lamella, primary wall, and secondary wall.
+
+FIGURE 3.1: Layers of plant cell wall
+
+42
+
+--- Page 43 ---
+THE CELL
+
+Cell wall
+Cell membrane
+Vacuole
+Mitochondrion
+Ribosomes
+Golgi apparatus
+Chromatin
+Nucleolus
+Smooth
+endoplasmic
+reticulum
+
+Chloroplasts
+Pore in cell wall
+(Plasmodesmata)
+Golgi vesicle
+Nuclear envelope
+Rough
+endoplasmic
+reticulum
+Cytoplasm
+
+FIGURE 3.2: Structure of a plant cell
+
+Intermediate
+filament
+Ribosomes
+Rough
+endoplasmic
+reticulum
+Nucelus
+Nucleolus
+Chromatin
+Golgi
+apparatus
+
+Mitochondria
+Cell membrane
+Cytoplasm
+Microtubule
+Centrosome
+Microfilament
+Lysosome
+Smooth
+endoplasmic
+reticulum
+Vacuole
+
+FIGURE 3.3: Structure of an animal cell
+
+43
+
+--- Page 44 ---
+THE CELL
+
+The primary wall is present just above the cell
+membrane. It is mainly composed of cellulose
+hemicellulose, and pectin. Cellulose forms fibres
+that crisscross over one another to form strong
+primary wall. Middle lamella holds together the
+primary walls of adjacent cells. It contains
+magnesium, calcium and pectin. Some plant cells
+e.g., xylem cells make secondary wall on the
+inner side of primary wall. It is mainly made of
+cellulose, lignin and other chemicals.
+
+The cell wall of algae is also composed of
+cellulose. The cell wall of prokaryotes is made of
+peptidoglycan (a single molecule made of
+amino acids and sugars). The cell wall of fungi is
+made of chitin.
+
+Cell Membrane
+
+FIGURE 3.4: Cellulose fibres in
+primary wall
+
+Plasmodesmata (singular
+plasmodesma) are the channels
+in cell walls that allow the
+exchange of molecules between
+adjacent cells.
+
+All cells have a thin and elastic cell membrane around the cytoplasm. It is
+selectively-permeable. It allows very few molecules to pass through it while
+blocks many other molecules.
+
+Cell membrane is composed of proteins and lipids and small quantities of
+carbohydrates. The structure of cell membrane is described as fluid-mosaic
+model. According to this model the lipids make a fluid-like bilayer in which
+protein molecules are submerged. The lipids and proteins can move laterally.
+Due to these movements, the pattern or "mosaic," of lipids and proteins
+constantly changes. Carbohydrates are joined with proteins (in the form of
+glycoproteins) or with lipids (in the form of glycolipids).
+
+In eukaryotic cells, many organelles e.g., mitochondria, chloroplasts, Golgi
+apparatus, endoplasmic reticulum, and lysosomes are also bounded by
+membranes.
+
+44
+
+--- Page 45 ---
+THE CELL
+
+Glycolipid Glycoprotein
+Outside Protein
+of cell
+Lipid
+bilayer
+Inside Proteins Cholesterol
+of cell
+
+Another lipid, cholesterol, is
+attached with the inner sides of
+the lipid bilayer. Cholesterol is
+absent in the membranes of
+most bacteria.
+
+FIGURE 3.5: The fluid- mosaic
+model of cell membrane
+
+Cytoplasm
+It is the jelly-like substance that fills the inside of
+a cell. It is a complex mixture of water, proteins,
+enzymes, salts, and other substances. Cytoplasm
+provides a medium for organelles to move and
+function. It also helps in the transport of
+materials throughout the cell. It acts as the site
+for various metabolic reactions e.g., Glycolysis
+(breakdown of glucose). It also stores food and wastes of the cell.
+
+Cytosol is a liquid part of the
+cytoplasm that includes
+molecules and small particles,
+such as ribosomes, but not
+membrane-bound organelles.
+
+Nucleus
+All eukaryotic cells have a prominent nucleus. In
+animal cells, it is present in the center. In mature
+plant cells, it is pushed to side due to a large
+central vacuole. The nucleus is bounded by a
+double membrane known as nuclear envelope.
+It is semi-permeable and has many small pores called nuclear pores. The
+inner jelly-like material of nucleus is called nucleoplasm. In nucleoplasm,
+there are one or more small bodies called nucleoli (singular; nucleolus). Here,
+ribosomes are assembled. Nucleoplasm contains fine thread-like material
+known as chromatin. It is composed of deoxyribonucleic acid (DNA) and
+proteins. When a cell starts dividing, its chromatin condenses and takes the
+shape of thick chromosomes. DNA contains genes which control all the
+activities of the cell. DNA is also responsible for the transmission of
+characteristics to the next generation. That is why it is called the hereditary
+material.
+
+The nucleus serves as the cell's
+"control center". It oversees
+cellular activities by directing
+the production of proteins.
+
+45
+
+--- Page 46 ---
+THE CELL
+
+Nuclear
+envelope
+Nuclear
+pore
+Chromatin
+condenses
+Chromosome
+Nucleolus
+Chromatin
+Nucleoplasm
+
+FIGURE 3.6: Structure of Nucleus and chromosome
+
+The prokaryotic cells do not contain a prominent nucleus. Their chromosome
+is made of DNA only and floats in cytoplasm.
+
+Cytoskeleton
+It is a network of thin tubes and filaments present throughout the cytoplasm.
+It consists of three parts i.e., microtubules, microfilaments, and intermediate
+filaments.
+
+Microtubules are hollow tubes made up tubulin protein. This part holds
+organelles in place, maintains a cell's shape, and act as tracks for organelles.
+Microtubules also make mitotic spindle, cilia and flagella.
+
+Microfilaments are finer than microtubules. These are made up of contractile
+proteins mainly actin. They help in cell movement e.g., the crawling of white
+blood cells and the contraction of muscle cells.
+
+Intermediate filaments are rods made of variety of proteins, mainly keratin
+and vimentin. They anchor the nucleus and some other organelles in the cell.
+They also make cell-to-cell junctions.
+
+46
+
+--- Page 47 ---
+THE CELL
+
+Cell membrane
+Endoplasmic
+reticulum
+Microfilaments
+Intermediate
+filaments
+Mitochondrion
+Microtubule
+
+FIGURE 3.7: Cytoskeleton
+
+Ribosome
+Ribosomes are tiny granular structures. They are
+the sites of protein synthesis. Ribosomes float
+freely in the cytoplasm and are also attached on
+the surface of rough endoplasmic reticulum. They
+are composed of almost equal amounts of
+proteins and ribosomal RNA (rRNA). Ribosomes
+are not bounded by membranes and so are also
+found in prokaryotes. Eukaryotic ribosomes are
+slightly larger than prokaryotic ones. Each
+ribosome consists of two subunits. The two
+subunits of a ribosome unite during the process of
+protein synthesis. When a ribosome has finished its work, its subunits get
+separated again.
+
+FIGURE 3.8: Ribosome
+
+Endoplasmic Reticulum
+It is a network of membrane-bounded channels present throughout the
+cytoplasm of eukaryotic cell. There are two types of endoplasmic reticulum.
+
+47
+
+--- Page 48 ---
+THE CELL
+
+Rough Endoplasmic Reticulum
+(RER): Numerous ribosomes are
+attached on its surface. RER
+serves the function in protein
+synthesis.
+
+Smooth Endoplasmic Reticulum
+(SER): It lacks ribosomes. It is
+involved in lipid metabolism
+and in the transport of
+materials from one part of the
+cell to the other. It also
+detoxifies the harmful
+chemicals that have entered the
+cell. In muscle cells, the SER is also involved in contraction process.
+
+FIGURE 3.9: Smooth and Rough Endoplasmic
+Reticulum
+
+Golgi Apparatus
+
+In 1898, an Italian physician Camillo Golgi discovered a set of flattened sacs in
+the cytoplasm. These flattened sacs, called cisternae are stacked over each
+other and make a structure known as Golgi apparatus. It is found in both
+plant and animal cells. It modifies proteins coming from rough ER and packs
+them into small membrane-bound sacs called Golgi vesicles. These sacs are
+kept in cell or are transported to exterior in the form of secretions.
+
+FIGURE 3.10: Golgi apparatus
+
+In 1906, Golgi was
+awarded Nobel Prize for
+physiology and medicine.
+
+48
+
+--- Page 49 ---
+THE CELL
+
+Lysosome
+Lysosomes were discovered by Belgian scientist Christian René de Duve.
+These are small membrane-bound vesicles that contain digestive enzymes.
+Lysosomes are predominantly found in animal cells.
+
+Lysosomes bud off from
+Golgi apparatus. Cell
+engulfs the food
+material in the form of
+food vacuole. Lysosome
+fuses with food vacuole
+and its digestive
+enzymes break down
+the food present in
+vacuole. Lysosomes also
+have enzymes for
+breaking cellular wastes.
+They also engulf the
+damaged organelles and break them. Lysosomes can store certain molecules
+for later use.
+
+FIGURE 3.11: Formation and function of Lysosome
+
+Mitochondria
+Mitochondria (singular: mitochondrion) are the "powerhouse" of the cell
+because they produce energy. They perform the reactions of aerobic
+respiration in which oxygen is used to break food (glucose) to release energy
+in the form of ATP.
+
+Mitochondria are double
+membrane-bounded organelles
+present only in eukaryotes. The
+outer membrane of
+mitochondria is smooth but the
+inner membrane forms many
+folds. These folds are called
+cristae (singular crista). They
+increase the surface area for
+respiration. The inner fluid-like material is called matrix. Mitochondria contain
+
+FIGURE 3.12: A Mitochondrion
+
+49
+
+--- Page 50 ---
+THE CELL
+their own DNA and ribosomes. The ribosomes of mitochondria are more
+similar to prokaryotic ribosomes than to eukaryotic ribosomes.
+
+Plastids
+Plastids are membrane-bounded organelles present in the cells of plants and
+photosynthetic protists (algae). There are three main types of plastids:
+chloroplasts, chromoplasts, and leucoplasts.
+
+Chloroplasts are green
+plastids. They are present in the
+cells of green parts of plants
+and in algae. They contain
+photosynthetic pigments e.g.,
+the green chlorophyll. They
+carry out photosynthesis. With
+the help of their pigments, they
+capture light energy and
+convert it into chemical energy.
+They use this energy to prepare
+glucose.
+
+Like mitochondria, chloroplasts
+are enclosed by double membrane. On the internal side of inner membrane,
+there are many sets of stacked membranes. These stacks are called grana
+(singular, granum). The sac-like structures which make a granum are called
+thylakoids. Photosynthetic pigments are present on the surface of thylakoids.
+A fluid called stroma surrounds the thylakoids. Like mitochondria,
+chloroplasts also contain DNA and ribosomes.
+
+Chromoplasts are the plastids that contain pigments such as carotenoids.
+These pigments are of bright colours. Chromoplasts are present in the cells of
+flower petals and fruits. Chromoplasts give colours to these parts, thus help in
+pollination and dispersal of fruit and seeds.
+
+Leucoplasts are plastids that have no pigments. They are involved in the
+storage of starches, lipids, and proteins. They are present in the cells of those
+parts of plants where food is stored e.g., underground stems, seeds, roots etc.
+
+50

@@ -1,0 +1,623 @@
+--- Page 1 ---
+Naae.:
+khawaja
+Muhammad
+Amin
+Zafar
+Ral Na:6324- BSAI - 23
+Sectien:
+Ariicial
+Tatelligence
+Camputer
+Ougpnizaian
+Asse.m bly
+Langage
+Assqnnat
+Elaating
+Point
+Rounding
+1.Round- to-Even
+i
+12.3455
+LE
+truncate(z)lAL
+3 digits aAer tepaint
+L= |2.34S
+to
+caleylate
+yaues
+dist
+L =
+12-346
+to te
+neares
+valee
+wee
+need
+its
+disance
+Broo He
+lower
+and
+-L
+12.3455
+- 12.345
+
+--- Page 2 ---
+dist
+L :0.0005
+12-346 - 12.3455
+dist 0: 0. 0005
+Sioce
+distLdist
+0
+wil
+choose
+the
+valve
+So.
+x
+12:346
+using Round
+to
+euen
+2:
+Rosnd
+toni ard
+Zero
+wheneueu
+aunding
+towads
+2e0
+ne
+troncated
+alue
+i.e L
+JSe
+H
+-
+12-345
+3.
+Round
+Up
+(t oo):
+alkeady
+exact ,
+e
+round
+it
+is
+postive
+U.
+and
+nat
+.
+2.346.
+Round
+Daun
+(- co):
+Always
+Raund
+deuh
+ta
+2-[2-35.
+
+--- Page 3 ---
+|45
+I:55
+2.45
+2. 55
+3.45
+3.55
+Round
+Ue
+2-5
+2.6
+
+3.5
+3.6
+
+Round
+Dawn
+|.4
+|5
+2.4
+2.5
+3.4
+3.5
+Roundto Even
+14
+
+2.6
+3.4
+3.6
+Us \.5L:\. 
+distL
+= 0.05
+-
+dist
+U
+
+choose
+value
+with
+exen LSR,ie b:
+dist
+L
+=
+0-05
+dist
+
+choose
+ever LSBie
+U|·6
+Rourd b even
+ uesuS
+(esult
+Since
+it
+hae
+statistically
+unbiased
+2
+rouhd
+downs
+and
+3
+ravnd ups
+c) Round
+te
+neavest
+balf
+using
+Round
+t
+Even
+-2 -(1{, 010)
+distl --Ls0.0L
+distU :U-
+:00I
+dist L
+= distU
+So
+()-010),
+(3.25)
+(Ul.o),
+(3)
+
+--- Page 4 ---
+.
+(ho.||),
+distL' z
+L-L
+=
+dist U
+dist L
+sa
+(2-615) (3)
+2,.
+dist
+L
+distU
+So,
+dist
+L
+dist
+e
+(I.000),(l:0).
+(3).
+(3)
+
+.lollo)
+Aist
+
+distL; dist
+U
+So
+LSB
+is
+0
+(2.75)
+
+(3)
+
+--- Page 5 ---
+Questan 2
+Floatiag
+Point
+Ari thrneic
+&
+PreciSion
+Loss
+al
+1. (3. 14 + lxlo)
+-
+Ix lo
+a)
+314+|xlo-lx lo'
+The
+Sinsle
+Precision
+TEEE 54
+has
+total
+24
+binayy
+bits
+recision
+23 bts
+plus Hhe one
+implict
+bit
+These2
+binav
+bits
+aunnle carcspond
+to
+
+decien
+diaitPrecisior
+1. (3|4+lx\o
+lo
+3.14
+x
+lo
+0: 000000000 3I4x lo
++ Lo000000000o0xlo
+O.00o000OO03I 4
++
+x lo
+he
+Suka
+has
+R
+diqts after
+the
+decimal
+but
+-onls
+sthre ,hence
+te
+tiny
+alue afhe
+decimal
+place
+qets lost
+KOunding
+3.14 + lxlo
+(o
+becomes
+equal
+h
+We
+Can7
+
+--- Page 6 ---
+So
+(3.14
+xI0°
+xlolo) -
+lx 10
+2.
+3.14 +(lxb" -|xLoe)
+3.14
++ (0.o)
+:3.
+\
+Thisshaus
+us
+Hhat
+when
+a
+Small
+numbey
+is.
+added
+to
+Smal
+number
+can
+be
+ost
+becauSe.
+He
+Alaatia
+point
+epresenttion
+cannot
+veprcsent
+their
+mesSice
+diferenee in
+imited
+bits
+b)float
+Aloat
+elo
+b=10c= -4 elo
+(a
++b+c
+a+(b+c)
+b=.o
+C
+= -
+x lo
+-
+
+--- Page 7 ---
+=(atb)+c
+(lxlo"+ [)-\vlD
+lo
++0.0000000001xlo°
+- |Io
+Snce
+H
+value
+inside
+te
+breckets
+can not
+exceed
+1
+diaits
+qre cis
+pre cision
+X=
+I.0000000
+
+a  (btc
++
+.0000000001x lo-xlo
++(-0.999949 941 x lo'°)
+- 09494991199 rounds
+to
+-| -0000000
++(-l.o000000
+\0
+Since. te
+associative
+law
+does
+nat
+sthictly
+bald
+for
+floatikq
+point numberS,
+changin
+He
+oxde
+in which
+opeations
+are
+foafemad ar
+Soaeieaes
+ed
+derentresults
+Hence_
+Conmpilers
+aaid
+re-aSSocialion
+optimizatio^s
+
+--- Page 8 ---
+Question
+3
+a)
+Conver sion
+and
+CompariSonsi
+True
+ats
+pcceshed th dauhleand ten canue.tcdl
+back
+to
+int. Ihe
+value
+a
+is mt afected
+by
+ConvekSion
+Since
+owble.
+can easil accomodate
+lall
+int s
+2
+=
+=
+(int
+double)2
+True
+--lint)(fhot)
+False
+bisvaluesat 
+can
+iose change due t eir
+Conesion to, Hetes(23.0000o
+d
+ldauble)(Hoat)d
+False
+shinking
+double
+dawnto
+a
+flaat
+aill
+afcot
+value
+Since
+double
+more
+pYccise
+than foat.
+iM==
+float) (double)f
+Irue
+te
+walee
+of
+oat f
+Can
+fit
+exacty
+as
+is
+double
+No
+loss ot any
+Sort occurs
+what
+ever
+
+--- Page 9 ---
+I·0/2 == I2.0
+True
+both
+sides
+Sides
+perloura
+double
+division
+and
+equal
+0-5
+|.({d)-{-d
+False
+due
+order
+a
+He
+opexations in t rct
+cauation,
+Kaunding
+eyvors
+can
+oCcur
+-
+elo
+ond d |-0
+CompaisoA
+oold
+become
+0.O
+(False)
+b Convevsion
+Eperinsent
+1.Convert
+d
+to
+Single
+puecisian
+lost
+d- 1. 234567890123456
+(llaot)d-
+1.234567&806309
+32
+2.
+Convest
+He
+vesul ting
+f
+back ito
+dauble :
+(double)!: 1.2345618&0630493164o62S
+3:
+Conn
+pare
+and
+Compute te
+reletive
+croY:
+relative
+eyroV
+=1843 x lo
+4.
+PreciSipn
+dievence
+betwcen
+Aloat
+&dosble :
+A
+Double
+has
+52-bit
+mantissa (&I5 decimal
+dinits)
+whereas  ot
+has
+23-bit
+manhss
+a (s7decimal
+diits
+
+--- Page 10 ---
+Ouelloa
+and
+Raundina Tod
+2ero
+i.
+(int)
++ 1c10
+An
+ouerflous
+ilL
+Yanqe
+of
+int
+OcCUr
+Since
+S
+Dut of
+1e1o is
+ii.lint)-1.99
+The
+Shaction
+part
+qets
+troncated,hence
+te
+numbev
+iS
+KOunded
+towardg
+iL.
+int) 1.9499
+Aachon
+qets
+troncated
+and momber
+gets
+Youbded
+tosads
+2er.
+iv.(Aloat)41677211
+6177216
+x
+lo
+Alaat
+can
+not
+exacty
+represent
+1617727:
+(double)(Gloat)
+16171211
+(dooble) 1.677726 x lo
+1:6171216x
+lo
+16177216.0
+A
+logc
+has
+accured
+in te
+Yalue
+due
+to
+He
+conver sion
+of
+dooble
+to
+Sloat

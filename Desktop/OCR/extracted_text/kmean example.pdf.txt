@@ -1,0 +1,65 @@
+--- Page 1 ---
+K = 2
+
+Data: individual variable 1 variable 2
+1 1.0 1.0
+2 1.5 2.0
+3 3.0 4.0
+4 5.0 7.0
+5 3.5 5.0
+6 4.5 5.0
+7 3.5 4.5
+
+step 2: decide centroids
+(1, 4) are centroids
+
+step 3: calculate each point distance
+from centroids using euclidean distance.
+(C1, 2) = √(1.5 - 1.0)² + (2.0 - 1.0)² = 1.12
+(C2, 2) = √(3.5 - 5.0)² + (2.0 - 7.0)² = 6.10
+
+Now calculate every point distance
+from centroid like above define step
+I have calculated for all points
+
+individual | variable 1 | variable 2 | centroid 1 | centroid 2
+group 1 [ 1 | 1.0 | 1.0 | 0 | 7.21
+        [ 2 | 1.5 | 2.0 | 1.12 | 6.10
+        [ 3 | 3.0 | 4.0 | 3.61 | 3.61
+group 2
+
+--- Page 2 ---
+(2)
+step 4:
+Now calculate new centroid for every
+group
+C₁ = 1.0 + 1.5 + 3.0 / 3 , 1.0 + 2.0 + 4.0 / 3 = (1.83, 2.33)
+C₂ = 5.0 + 3.5 + 4.5 + 3.5 / 4 , 7.0 + 5.0 + 5.0 + 4.5 / 4 = (4.12, 5.38)
+
+Now repeate (step 2 — 4)
+C₁ distance from point 1
+
+(C₁, 1) = √(1.0 - 1.83)² + (1.0 - 2.33)² = 1.57
+(C₂, 1) = √(1.0 - 4.12)² + (1.0 - 5.38)² = 5.38
+
+Now calculate distance for all points
+individual | variable₁ | Variable ₂ | centroid₁ | Centroid₂
+1 | 1.0 | 1.0 | 1.57 | 5.38
+2 | 1.5 | 2.0 | 0.47 | 4.28
+3 | 3.0 | 4.0 | 2.04 | 1.78
+4 | 5
+
+--- Page 3 ---
+individual | variable1 | variable 2 | centroid 1 | centroid 2
+1 | 1.0 | 1.0 | 0.56 | 5.02
+2 | 1.5 | 2.0 | 0.56 | 3.92
+3 | 3.0 | 4.0 | 3.05 | 1.42
+4 | 5.0 | 7.0 | 6.66 | 2.20
+5 | 3.5 | 5.0 | 4.16 | 0.41
+6 | 4.5 | 5.0 | 4.78 | 0.61
+7 | 3.5 | 4.5 | 3.75 | 0.72
+
+as groups not change so stopping
+condition occurs.
+
+Scanned with CamScanner

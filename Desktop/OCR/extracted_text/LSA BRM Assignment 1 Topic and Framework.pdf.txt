@@ -1,0 +1,136 @@
+--- Page 1 ---
+Assignment # 1 
+Course: Business Research Methods  
+Instructor: Nadeem Iqbal 
+Program: BS Aviation Management (BSAM) 
+Word Count: 300-500 
+             Semester: 6B (Six) 
+             Batch: BSAM-6B     
+             Code: RM03213  
+             Due Date: 04-03-2026 
+Instructions: 
+● The Assignments must be type written with proper cover page. 
+● Font: Time New Roman/Calibri 
+● Font Size: Headings 16, 14, 13 bold, Normal Text 11/12 
+● Alignment: Justified 
+● Spacing: Line 1.5, Paragraph Before 6, after 12 
+● Assignments without proper formatting will be rejected  
+● Assignments must be submitted on Slate in PDF Format only 
+● 3 marks will be deducted for maximum 2 days’ late submission 
+● No assignment will be accommodated after that. 
+● Plagiarism is strictly prohibited 
+ 
+70148044 
+Jareer Javed 
+SAP ID 
+NAME 
+70151969   Muhammad Abdullah 
+SAP ID 
+NAME 
+SAP ID 
+NAME 
+SAP ID 
+NAME 
+ 
+Task: Select a topic of your choice for research and develop a theoretical framework for it. 
+Give at least 10 references of the source articles from where the framework is developed.  
+Problem:  
+ 
+Factors affecting safety complianxe behavoiour among ground staff in aviation industry of Pakistan. 
+Topic/Problem Statement: 
+The aviation industry is very concerned about safety, especially when it comes to ground operations where 
+employees handle aircraft, baggage, refuelling, and helping passengers. In Pakistan, aviation ground staff often 
+have a lot of work to do, have to work odd hours, don't get enough training, and don't get enough help from 
+their leaders. These things could affect how closely workers follow safety rules and procedures. 
+ 
+Research Question:  
+• What effect does the safety climate have on how people follow safety rules? 
+• How do programs for training and development affect how well people follow safety rules? 
+Lahore School of Aviation 
+The University of Lahore 
+Marks 
+Obtained
+
+--- Page 2 ---
+• How does support from leaders help people act more safely? 
+• How do work hours and shifts affect safety compliance? 
+ 
+Rationale to choose the Topic 
+To avoid accidents and keep things running smoothly, the aviation industry needs to follow strict safety rules. 
+Ground staff are very important for keeping planes safe and helping with flight operations. But there hasn't been 
+much research on the behavioral aspects of aviation safety among ground employees in many developing 
+countries, like Pakistan. Knowing what affects safety compliance behaviour can help aviation companies make 
+training programs better, improve leadership skills, and handle workloads better. This study will yield insights 
+that can assist aviation authorities and airline management in improving workplace safety culture and mitigating 
+operational risks. 
+Theoretical Framework 
+S. 
+No. 
+Independent 
+Variables 
+Dependent Variables 
+Mediating Variables 
+(if any) 
+Moderating Variables 
+(if any) 
+1 
+Safety Climate Culture 
+Safety compliance and 
+Behavior  
+None 
+ 
+2 
+Training and 
+development  
+ 
+ 
+ 
+3 
+Leadership support 
+ 
+ 
+ 
+4 
+Workload and shift 
+patterns  
+ 
+ 
+ 
+5 
+ 
+ 
+ 
+ 
+ 
+Model: 
+  
+ 
+ 
+ 
+ 
+Safety Culture and Climate 
+Training and Development 
+Leadership support 
+Workload and Shift Patterns 
+ 
+ 
+Safety Compliance Behavior among 
+ground staff in aviation industry of 
+Pakistan 
+Safety Compliance and 
+Behavior.
+
+--- Page 3 ---
+References (APA-7 referencing style) 
+ 
+Neal, A., & Griffin, M. A. (2006). A study of the lagged relationship between safety climate, safety motivation, 
+safety behavior and accidents. Journal of Applied Psychology, 91(4), 946–953. 
+Burke, Michael J. et al. (2006). Comparative performance of worker safety and health training techniques. 
+American Journal of Public Health, 96(2), 315-324.                                                 
+ 
+Clarke, Sharon (2013). Meta-analytic review of transformational and transactional leadership style of safety 
+behavior  
+Caruso, Claire C. (2014). Adverse effect of rotating work and the long work hours . Rehabilitation nursing, 
+39(1), 16-25. 
+Hofmann, D. A., & Morgeson, F. P. (1999). Safety-related behavior as a social exchange. Academy of 
+Management Journal, 42(3), 286–296.

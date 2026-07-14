@@ -1,0 +1,200 @@
+--- Page 1 ---
+Comparative Analysis Report
+Comparative Analysis Report
+Fine-Tuning DistilBERT for Sentiment Classification (SST-2)
+1. Overview
+This report compares four fine-tuning strategies applied to a pretrained DistilBERT model ( distilbert-base-uncased ) on the
+SST-2 sentiment classification dataset (GLUE benchmark). Parameter-Efficient Fine-Tuning (PEFT/LoRA) was implemented
+separately and is excluded from this comparison by scope.
+The four strategies evaluated:
+1. Feature Extraction — freeze the entire DistilBERT base; train only the classification head
+2. Full Fine-Tuning — train all model parameters (base + head)
+3. Layer-wise Fine-Tuning — freeze the base, then selectively unfreeze the top Transformer layers (layer.4, layer.5)
+4. Domain-Specific Fine-Tuning — continue masked-language-model pretraining on unlabeled SST-2 sentences first,
+then fully fine-tune for classification
+All strategies used the same dataset splits (SST-2 train/validation), same tokenizer, and the same evaluation metrics
+(accuracy, F1, confusion matrix) for a fair comparison.
+2. Methodology
+2.1 Model and Dataset
+Pretrained model: distilbert-base-uncased , loaded via HuggingFace’s AutoModelForSequenceClassification (and 
+AutoModelForMaskedLM for the domain-adaptation stage).
+Dataset: SST-2 (Stanford Sentiment Treebank, binary), accessed via the GLUE benchmark ( load_dataset("nyu-
+mll/glue", "sst2") ). Labels: 0 = negative , 1 = positive .
+Tokenization: DistilBERT’s native WordPiece tokenizer ( AutoTokenizer ), with padding="max_length" , truncation=True ,
+and max_length=128 .
+Data formatting: Tokenized datasets were reduced to input_ids , attention_mask , and labels , then converted to
+PyTorch tensor format ( set_format("torch") ) for use with HuggingFace’s Trainer .
+2.2 Training Framework
+All four strategies were trained using HuggingFace’s Trainer API with TrainingArguments , which internally handles the
+training loop, optimizer (AdamW), evaluation scheduling, and checkpointing. load_best_model_at_end=True with 
+metric_for_best_model="accuracy" was used throughout to retain the best-performing checkpoint rather than the final
+epoch’s weights.
+2.3 Evaluation Metrics
+Each strategy was evaluated on the SST-2 validation split using: - Accuracy and F1-score, computed via HuggingFace’s 
+evaluate library inside a compute_metrics function passed to Trainer . - Confusion matrix and full classification report
+(precision/recall/F1 per class), computed via sklearn.metrics on the Trainer.predict() output ( predictions , label_ids ).
+2.4 Strategy-Specific Implementation
+(1) Feature Extraction All parameters within model.distilbert were frozen ( param.requires_grad = False ), leaving only
+the newly-initialized classification head ( pre_classifier , classifier ) trainable. Learning rate: 1e-3 ; epochs: 5 .
+
+--- Page 2 ---
+(2) Full Fine-Tuning No parameters frozen — the entire model (base + head) was updated during training. A low learning
+rate ( 2e-5 , the standard value recommended for BERT-family full fine-tuning) was used to avoid catastrophic forgetting of
+pretrained knowledge. Epochs: 3 .
+(3) Layer-wise Fine-Tuning The base model was first fully frozen, then the top two Transformer encoder blocks ( layer.4 , 
+layer.5 out of DistilBERT’s six blocks) were selectively unfrozen via named_parameters() filtering, along with the
+classification head. Learning rate: 3e-5 ; epochs: 4 .
+(4) Domain-Specific Fine-Tuning Implemented as a two-stage process: - Stage 1 (Domain-Adaptive Pretraining):
+DistilBERT was loaded via AutoModelForMaskedLM and continued training on unlabeled SST-2 training sentences using
+masked-language-modeling ( DataCollatorForLanguageModeling , mlm_probability=0.15 ). No classification labels were used in
+this stage. - Stage 2 (Task Fine-Tuning): The domain-adapted weights were saved and reloaded as 
+AutoModelForSequenceClassification , then fully fine-tuned on labeled SST-2 data using identical hyperparameters to strategy
+(2), isolating the effect of domain adaptation from the effect of fine-tuning depth.
+2.5 Comparison Criteria
+Strategies were compared along four dimensions, per the task’s evaluation goals: predictive performance (accuracy, F1,
+confusion matrix), parameter efficiency (count and percentage of trainable parameters), training cost (wall-clock training
+time), and generalization behavior (training vs. validation loss trends, to flag overfitting).
+3. Results Summary
+Strategy
+Trainable
+Params
+Trainable %
+of Model
+Accuracy
+F1-Score
+Training
+Time*
+Epochs
+Feature
+Extraction
+[FILL IN]
+[FILL IN]
+[FILL IN]
+[FILL IN]
+[FILL IN]
+5
+Full Fine-Tuning
+~66,000,000
+100%
+[FILL IN]
+[FILL IN]
+[FILL IN]
+3
+Layer-wise
+Fine-Tuning
+[FILL IN]
+[FILL IN]
+[FILL IN]
+[FILL IN]
+[FILL IN]
+4
+Domain-
+Specific Fine-
+Tuning
+~66,000,000
+100%
+[FILL IN]
+[FILL IN]
+[FILL IN] **
+3 (+3 MLM)
+* Wall-clock training time, reported by trainer.train() ‘s output or TrainingArguments ’ logged runtime. ** Include both
+Stage 1 (domain-adaptive MLM pretraining) and Stage 2 (classification fine-tuning) time separately if reporting granularity is
+required.
+How to retrieve these numbers from your notebook:
+Each dictionary contains eval_accuracy , eval_f1 , eval_loss , and eval_runtime . Trainable parameter counts can be
+retrieved with:
+4. Per-Strategy Analysis
+3.1 Feature Extraction
+results_fe            # Feature Extraction  -> trainer.evaluate()
+results_full           # Full Fine-Tuning    -> trainer_full.evaluate()
+results_layerwise      # Layer-wise          -> trainer_layerwise.evaluate()
+results_domain_specific # Domain-Specific    -> trainer_domain_specific.evaluate()
+sum(p.numel() for p in model.parameters() if p.requires_grad)
+
+--- Page 3 ---
+Approach: All DistilBERT base parameters frozen ( requires_grad = False ); only the randomly-initialized classification head
+( pre_classifier , classifier ) was trained.
+Reasoning: This strategy treats DistilBERT purely as a fixed feature extractor, reusing its general-purpose language
+representations without adapting them to the sentiment domain.
+Expected trade-off: Fastest training, lowest GPU memory footprint, lowest overfitting risk — but typically the lowest
+accuracy of the four, since the underlying representations cannot adjust to sentiment-specific patterns.
+Observed result: [FILL IN — summarize accuracy/F1 and confusion matrix pattern, e.g. "the model showed a mild bias 
+toward predicting negative, with recall on positive at X%"]
+3.2 Full Fine-Tuning
+Approach: No freezing — all ~66M parameters (base + head) updated during training, using a low learning rate (2e-5) to
+avoid catastrophic forgetting of pretrained knowledge.
+Reasoning: Allows the model maximum flexibility to reshape its internal representations specifically for sentiment
+classification.
+Expected trade-off: Typically the highest accuracy among strategies (aside from domain-adapted variants), at the cost of
+highest compute/GPU memory and greatest overfitting risk on smaller datasets.
+Observed result: [FILL IN — compare accuracy/F1 directly against Feature Extraction to quantify the "cost of 
+adaptation" gain]
+3.3 Layer-wise Fine-Tuning
+Approach: Base frozen except the top 2 Transformer blocks ( layer.4 , layer.5 ), which were unfrozen and trained
+alongside the classification head.
+Reasoning: Early Transformer layers capture generic linguistic patterns (syntax, word co-occurrence) that transfer well
+across tasks; later layers capture more abstract, task-specific representations. Selectively unfreezing only the later layers
+lets the model partially adapt without the full cost/risk of Full Fine-Tuning.
+Expected trade-off: A middle ground — better accuracy than Feature Extraction, fewer trainable parameters and lower
+overfitting risk than Full Fine-Tuning.
+Observed result: [FILL IN — state where it landed relative to Feature Extraction and Full Fine-Tuning]
+Note: Only one unfreezing configuration (top 2 layers) was tested here. If the assignment expects a gradual sweep (e.g. top
+1, top 2, top 3… layers, each trained and evaluated separately), that extension can be added as a follow-up experiment
+plotting accuracy vs. number of unfrozen layers.
+3.4 Domain-Specific Fine-Tuning
+Approach: Two-stage process — (1) continued masked-language-model pretraining on unlabeled SST-2 training sentences
+to adapt DistilBERT’s language representations to movie-review-style text, followed by (2) standard full fine-tuning for
+classification, using identical hyperparameters to Section 4.2 (Full Fine-Tuning).
+Reasoning: Since Stage 2 hyperparameters are identical to Full Fine-Tuning, any performance difference isolates the effect
+of domain-adaptive pretraining specifically.
+Expected trade-off: Highest potential accuracy if the domain gap is meaningful, at the added cost of the extra MLM
+pretraining stage. However, since SST-2 sentences are short and stylistically similar to generic text, the domain gap here is
+modest compared to more specialized domains (e.g., legal or medical text) — so improvement over plain Full Fine-Tuning
+may be small.
+Observed result: [FILL IN — explicitly compare against Full Fine-Tuning; note whether domain adaptation produced a 
+measurable gain or negligible difference]
+
+--- Page 4 ---
+5. Comparative Discussion
+4.1 Accuracy vs. Efficiency Trade-off
+[FILL IN once results are available. Example framing:]
+Feature Extraction trained in the shortest time with the fewest trainable parameters, but produced the lowest
+accuracy ( X% ), confirming that a frozen pretrained representation, while useful, is not fully optimized for sentiment-
+specific decision boundaries. Full Fine-Tuning and Domain-Specific Fine-Tuning both required updating the entire
+~66M-parameter model, resulting in the longest training times, but achieved the highest accuracy ( X% and X%
+respectively). Layer-wise Fine-Tuning offered a middle ground, achieving X% accuracy — closer to Full Fine-Tuning
+than Feature Extraction — while training only X% of the total parameters, X x faster than Full Fine-Tuning.
+4.2 Overfitting and Generalization
+[FILL IN based on training vs. validation loss curves from each trainer's logs]
+Things worth checking directly from your trainer.state.log_history for each run: - Did training loss keep decreasing while
+validation loss plateaued or increased? → sign of overfitting - Full Fine-Tuning is most prone to this given its parameter count;
+Feature Extraction is least prone - Layer-wise sits in between
+4.3 Confusion Matrix Patterns
+[FILL IN — compare whether errors were symmetric (roughly equal false positives/negatives) or skewed toward one class 
+across strategies]
+A useful comparison point: if Feature Extraction shows a class-imbalanced error pattern that resolves in Full Fine-
+Tuning/Domain-Specific results, this suggests the frozen representations were not perfectly separating the two sentiment
+classes, while adaptable layers were able to correct this.
+4.4 Domain Adaptation Value
+[FILL IN] — State plainly whether Domain-Specific Fine-Tuning’s extra pretraining stage was worth the added
+computational cost, given the actual accuracy delta observed versus plain Full Fine-Tuning.
+6. Recommendation
+[FILL IN once results are in — pick the best strategy for a stated priority, e.g.:]
+If accuracy is the top priority and compute is not a constraint: [Full Fine-Tuning / Domain-Specific — whichever 
+scored highest]
+If compute/time efficiency is the top priority: [Feature Extraction, or Layer-wise if it recovers most of the 
+accuracy gap]
+Best overall balance: [state which strategy, with brief justification]
+7. Limitations
+Domain-adaptive pretraining reused SST-2’s own training sentences (with labels dropped) rather than an external,
+larger corpus of movie reviews — the domain gap being bridged is therefore smaller than in a real-world domain-
+adaptation scenario.
+Layer-wise Fine-Tuning was evaluated at only one unfreezing depth (top 2 layers); a fuller sweep across multiple
+depths would give a more complete picture of the accuracy/efficiency curve.
+Results reflect a single training run per strategy; hyperparameter sensitivity (learning rate, epoch count) was not
+exhaustively tuned for each method, and results may vary with different seeds or configurations.
+Appendix: Confusion Matrices
+
+--- Page 5 ---
+(Insert the four confusion matrix plots generated in your notebook — Feature Extraction, Full Fine-Tuning, Layer-wise,
+Domain-Specific — here, or reference their figure numbers if this report is exported to Word/PDF.)

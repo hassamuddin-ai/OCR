@@ -1,0 +1,31 @@
+--- Page 1 ---
+Government College University, Lahore
+Fuzzy Logic Based Restaurant Wait Time
+Prediction System
+Subject: Knowledge Representation & Reasoning
+Submitted By: Tayyab Hassan
+Roll No: 6355-BS-AI-23
+Department of Artificial Intelligence
+
+--- Page 2 ---
+Introduction
+Restaurant wait time prediction is uncertain due to dynamic factors such as crowd, staff, and time.
+Fuzzy logic helps model this uncertainty using linguistic variables to produce flexible predictions.
+Membership Functions (Customers)
+Label
+Type
+Range
+Low
+Trapezoidal
+(0,0,20,40)
+Medium
+Triangular
+(30,50,70)
+High
+Triangular
+(60,80,100)
+Very High
+Trapezoidal
+(90,100,100,100)
+Sample Situation
+Given: Customers=60, Staff=10, Time=15, Tables=25 Result: Medium Wait Time (~25 minutes)

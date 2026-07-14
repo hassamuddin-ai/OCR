@@ -1,0 +1,3 @@
+GPT vs BERT vs T5 — Comparison Table
+A side-by-side comparison of the three foundational Transformer-based language model families, covering architecture, training objectives, strengths, and typical applications.
+Sources: Yenduri et al., "GPT (Generative Pre-trained Transformer) – A Comprehensive Review," IEEE Access, 2024; foundational Transformer architecture (Vaswani et al., 2017).
